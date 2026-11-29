@@ -100,24 +100,24 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);border-color
 <script src="https://antargfx.github.io/main-header.js"></script>
 <script src="https://antargfx.github.io/main-footer.js"></script>
 <script>
-var _0 = ["/* Virtual clock: makes any HTML animation deterministic, frame by frame. */\n(function () {\n  var now = 0, tid = 1, rid = 1, timers = [], rafs = [], seed = 1234567;\n  var base = 1767225600000, D = Date;\n  window.__rafReal = window.requestAnimationFrame.bind(window);\n  Math.random = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };\n  performance.now = function () { return now; };\n  window.Date = class VDate extends D {\n    constructor(...a) { if (a.length === 0) super(base + now); else super(...a); }\n    static now() { return base + now; }\n  };\n  window.setTimeout = function (f, ms) {\n    var a = [].slice.call(arguments, 2), id = tid++;\n    timers.push({ id: id, due: now + (+ms || 0), f: f, a: a, iv: 0 }); return id;\n  };\n  window.setInterval = function (f, ms) {\n    var a = [].slice.call(arguments, 2), id = tid++, iv = Math.max(+ms || 0, 1);\n    timers.push({ id: id, due: now + iv, f: f, a: a, iv: iv }); return id;\n  };\n  window.clearTimeout = window.clearInterval = function (id) { timers = timers.filter(function (t) { return t.id !== id; }); };\n  window.requestAnimationFrame = function (f) { var id = rid++; rafs.push({ id: id, f: f }); return id; };\n  window.cancelAnimationFrame = function (id) { rafs = rafs.filter(function (r) { return r.id !== id; }); };\n  window.__vcAdvance = function (t) {\n    now = t;\n    var guard = 0;\n    while (guard++ < 10000) {\n      var due = timers.filter(function (x) { return x.due <= now; }).sort(function (a, b) { return a.due - b.due; })[0];\n      if (!due) break;\n      if (due.iv) due.due += due.iv; else timers = timers.filter(function (x) { return x !== due; });\n      try { due.f.apply(window, due.a); } catch (e) { console.error(e); }\n    }\n    var list = rafs; rafs = [];\n    list.forEach(function (r) { try { r.f(now); } catch (e) { console.error(e); } });\n    try { document.getAnimations().forEach(function (a) { a.pause(); a.currentTime = now; }); } catch (e) {}\n  };\n})();\n", "_", "getElementById", "_2", "", "replace", ";pma&", "split", "reverse", "join", ";tl&", ";tg&", ";touq&", ";93#&", "_3", "_4", "tsaot", "_5", "textContent", "classList", "remove", "edih", "add", "noitamotuA hctaB \u2014 oidutS neGdiV", "\u0964\u09A8\u09C1\u09B0\u0995 \u099F\u09CD\u09B0\u09CB\u09AA\u09B8\u09CD\u0995\u098F \u0995\u09BF\u099F\u09C7\u09AE\u09CB\u099F\u0985 \u0993\u09BF\u09A1\u09BF\u09AD p0801 DH \u09CB\u09B2\u09C1\u0997\u09AC\u09B8 \u09C7\u0995\u09BF\u09B2\u09CD\u0995 \u0995\u098F \u09C7\u09B0\u0995 \u09BE\u09AE\u099C \u09C7\u09A4\u0989\u09BF\u0995 \u09A1\u09CB\u0995 \u0995\u09BF\u09A7\u09BE\u0995\u098F \u09C7\u09AC\u09BE\u09AD\u098F \u0964\u09A8\u09C1\u09AA\u09BE\u099A \"\u09A8\u09C1\u09B0\u0995 \u0997\u09CB\u09AF \u09C7\u09A4\u0989\u09BF\u0995\" \u09C7\u09B0\u0995 \u099F\u09CD\u09B8\u09C7\u09AA \u09C7\u09B2\u09C1\u099F \u09C7\u09B0\u0995 \u09BF\u09AA\u0995 \u09BE\u099F\u09C7\u09B8 \u09C7\u09AC\u09C7\u09A6 \u09A1\u09CB\u0995 LMTH \u09C7\u09AF IA )\u09E9 \u0964)\u09A1\u09C1\u09AE ,\u09DF\u09B7\u09BF\u09AC ,\u0999\u09B0( \u09A8\u09C1\u0996\u09BF\u09B2 \u09BE\u09DF\u09BF\u09A1\u0987\u0986 \u09B0\u09BE\u09A8\u09AA\u0986 \u09C7\u09B6\u0982\u0985 EMEHT )\u09E8 \u0964\u09A8\u09BF\u09A6 \u099F\u09C7\u09B2\u09CD\u09AA\u09AE\u09C7\u099F \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA \u09B0\u09C7\u099A\u09BF\u09A8 )\u09BF\u09A6\u09BE\u09AF\u09CD\u09A4\u0987 edualC ,inimeG ,TPGtahC( \u09C7\u0995-IA )\u09E7", "_7", "]ereh aedi ruoy ebircsed[", "tupnIemeht", "value", "trim", "_10", "settings", "promptTemplate", "_11", "clipboard", "writeText", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BF\u09AA\u0995 \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA", "_12", "createRange", "selectNodeContents", "xoBtpmorp", "removeAllRanges", "addRange", "\u09A8\u09C1\u09B0\u0995 \u09BF\u09AA\u0995 \u09C7\u09B0\u0995 \u099F\u09CD\u0995\u09C7\u09B2\u09BF\u09B8 \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA", "txeTediug", "guide", "querySelectorAll", "bat.", "forEach", "toggle", "no", "dataset", "tab", "loot", "ediug", "-p", "addEventListener", "kcilc", "tpmorPypoc", "tupni", "ok", "status", "blob", "_16", "onload", "result", "readAsDataURL", "test", "push", "_19", "all", "map", "href", "_20", "parseFromString", "lmth/txet", "_21", "]ferh[]\"teehselyts\"=~ler[knil", "getAttribute", "ferh", "_23", "_24", "text", "_25", "createElement", "elyts", "replaceWith", "]crs[gmi", "_26", "crs", "setAttribute", "tpircs", "_27", "head", "prepend", ">lmth EPYTCOD!<", "documentElement", "outerHTML", "0801,0291", "Landscape Full HD 1080p (1920\xD71080) \uD83D\uDCA5", "0291,0801", ")0291\xD70801( p0801 DH lluF tiartroP", "0801,0801", ")0801\xD70801( p0801 DH lluF erauqS", "027,0821", ")027\xD70821( p027 DH epacsdnaL", "0821,027", ")0821\xD7027( p027 DH tiartroP", "0441,0652", ")0441\xD70652( p0441 DHQ epacsdnaL", "0612,0483", ")0612\xD70483( DHU K4 epacsdnaL", "tmf", "innerHTML", "slliH evawhtnyS tesnuS", "sevaW hekoB nedloG", "_30", "_32", "match", "_34", "code", "_36", "_37", "title", "gnidnep", "reniatnoCeueuq", "filter", "enod", "length", "yrammuSeueuq", "meti-q", "gniredner", "evitca ", "sizeMB", "enod ", "rorre", "errorMsg", "rre ", "blobUrl", "id", "toLocaleString", " \u2022", "delbasid", "previewQueueItem", "find", "eltiTmeti", "gaTweiverPevitca", "removeQueueItem", "_45", "findIndex", "revokeObjectURL", "splice", "downloadQueueItem", "_46", "outName", "_47", "a", "download", "body", "appendChild", "click", "_48", "tnuoCtuo", "noitceStuo", "yrellaGtuo", "name", "eueuQdda", "onclick", "\u09A8\u09C1\u09B0\u0995 \u099F\u09CD\u09B8\u09C7\u09AA \u09A1\u09CB\u0995 LMTH \u09C7\u09AE\u09A5\u09B0\u09CD\u09AA", "_51", "_53", "elpmas", "_54", "raelc", "itluMlpu", "itluMelif", "onchange", "_55", "target", "files", "_56", "_57", "_59", "eueuQraelc", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BE\u09B0\u0995 \u09B0\u09BE\u0995\u09CD\u09B7\u09BF\u09B0\u09AA \u0989\u09BF\u0995", "enoDteser", "\u09A4\u09C1\u09A4\u09CD\u09B8\u09B0\u09CD\u09AA \u09AF\u09CD\u09A8\u099C \u09B0\u09C7\u09B0\u09BE\u09A1\u09CD\u09A8\u09C7\u09B0 \u09DF\u09BE\u09B0\u09A8\u09C1\u09AA \u09AE\u09C7\u099F\u0987\u0986 \u09CB\u09B2\u09C1\u0997\u09AC\u09B8", "ntBllAld", "_60", "_61", "ts", ",", "_62", "min", "round", "vp", "egats", "parentElement", "clientWidth", "_63", "style", "width", "xp", "height", "transform", "eziser", "_64", "gnirts", "...\u09C7\u099B\u09CD\u099A\u09B9 \u09A4\u09C1\u09A4\u09CD\u09B8\u09B0\u09CD\u09AA \u0989\u09BF\u09AD\u09BF\u09B0\u09CD\u09AA", "srcdoc", "now", "\u0964\u09A8\u09C1\u09B0\u0995 \u09C1\u09B0\u09C1\u09B6 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985 \u09C7\u0995\u09BF\u09B2\u09CD\u0995 \u0995\u098F \u09C7\u09B0\u0995 \u0997\u09CB\u09AF \u09C7\u09A4\u0989\u09BF\u0995 \u09A1\u09CB\u0995 \u0995\u09BF\u09A7\u09BE\u0995\u098F \u0964\u09C7\u099B\u09B2\u099A \u0989\u09BF\u09AD\u09BF\u09B0\u09CD\u09AA", "daol", "edoC rotidE", "tratser", "isIntersecting", "observe", "hidden", "loot-p", "contains", "contentWindow", "__vcAdvance", "kcolc", "rud", "toFixed", "s", "*", "cloneNode", "_66", "_67", "_68", "_69", "getAnimations", "effect", "_70", "pseudoElement", "get", "_71", "set", "getKeyframes", "keys", "tesffo", "gnisae", "etisopmoc", "tesffOdetupmoc", "taolFssc", "includes", "_72", "tagName", "SAVNAC", "_73", "toDataURL", "gnp/egami", "gmi", "className", "clientHeight", "has", "getComputedStyle", "setProperty", "noitamina", "enon", "tnatropmi", "noitisnart", "tpircson,tpircs", "overflow", "neddih", "serializeToString", "_78", "src", ",8-ftu=tesrahc;lmx+gvs/egami:atad", "decode", ")0 ,0 ,0 ,0(abgr", "tnerapsnart", "_79", "backgroundColor", "setTransform", "fillStyle", "ffffff#", "fillRect", "drawImage", "430046.1cva", "330046.1cva", "230046.1cva", "A20046.1cva", "820046.1cva", "8200d4.1cva", "f10024.1cva", "_80", "_81", "isConfigSupported", "supported", "onerror", "denifednu", "sj.rexum-4pm/dliub/3.1.5@rexum-4pm/mpn/ten.rviledsj.ndc//:sptth", "sj.rexum-4pm/dliub/3.1.5@rexum-4pm/moc.gkpnu//:sptth", "padStart", "0", "_86", "_oediv", "_87", "_88", "spf", "max", "q", "\u0964\u09BF\u09A8\u09DF\u09BE\u09AF \u09BE\u09DF\u0993\u09BE\u09AA \u09B0\u09BE\u09A1\u09CB\u0995\u09A8\u098F \u0993\u09BF\u09A1\u09BF\u09AD 462.H \u09C7\u09B8\u0987\u09BE\u09AD\u09BF\u09A1 \u0987\u098F", "emarfi", "xobdnas", "nigiro-emas-wolla stpircs-wolla", "cssText", "contentDocument", "fonts", "ready", "savnac", "getContext", "d2", "Muxer", "ArrayBufferTarget", "cva", "yromem-ni", "_94", "addVideoChunk", "configure", "\u0964\u09A8\u09C7\u099B\u09C7\u09DF\u09BF\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985 \u09C0\u09B0\u09BE\u0995\u09B0\u09BE\u09B9\u09AC\u09AF\u09CD\u09AC", "_97", "encode", "close", "encodeQueueSize", "_98", "llif", "%", "tcPemarf", "_100", "ceil", "flush", "finalize", "_101", "buffer", "4pm/oediv", "createObjectURL", "size", "lDotua", "checked", "hctaBog", "!\u0987\u09C7\u09A8 \u09A1\u09CB\u0995 LMTH \u09CB\u09A8\u09CB\u0995 \u09C7\u09A4\u0989\u09BF\u0995", "redocnEoediV", "\u0964\u09A8\u09C1\u09B0\u0995 \u09B0\u09BE\u09B9\u09AC\u09AF\u09CD\u09AC emorhC elgooG \u09C7\u09A4-CP \u09BE\u09AC diordnA \u0964\u0987\u09C7\u09A8 )scedoCbeW( \u09B0\u09BE\u09A1\u09CB\u0995\u09A8\u098F \u0993\u09BF\u09A1\u09BF\u09AD \u09C7\u09B0\u09BE\u099C\u0989\u09BE\u09B0\u09CD\u09AC \u0987\u098F", "\u0964\u09A8\u09C1\u09B0\u0995 \u09BE\u099F\u09CD\u09B7\u09C7\u099A \u09B0\u09BE\u09AC\u0986 \u09C7\u09B0\u0995 \u09C1\u09B2\u09BE\u099A \u099F\u09C7\u09A8 \u0964)\u09BF\u09A8\u09DF\u09B9 \u09A1\u09CB\u09B2 rexum-4pm( \u09A8\u099C\u09CB\u09DF\u09B0\u09CD\u09AA \u0997\u09CB\u09AF\u0982\u09B8 \u099F\u09C7\u09A8\u09B0\u09BE\u099F\u09CD\u09A8\u0987", "rekcit", "desuap", "disabled", "hctaBpots", "_103", "wakeLock", "request", "neercs", "_104", "_107", "-wor-q", "scrollIntoView", "htooms", "tseraen", "%0", "tcPhctab", "lliFhctab", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BE\u09B0\u0995 \u09B2\u09BF\u09A4\u09BE\u09AC", "message", "_108", "release", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09CB\u09A8\u09BE\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985", "\u0964\u09A8\u09C1\u09B0\u0995 \u09BE\u09B7\u09CD\u0995\u09C7\u09AA\u0985 \u09C7\u09B0\u0995 \u09B9\u09B0\u09CD\u0997\u09C1\u09A8\u0985 ...\u09C7\u099B\u09CD\u099A\u09B9 \u09CB\u09A8\u09BE\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985", "getItem", "ldotua_fv", "setItem", "1", "brand"];
+var _0 = ["/* Virtual clock: makes any HTML animation deterministic, frame by frame. */\n(function () {\n  var now = 0, tid = 1, rid = 1, timers = [], rafs = [], seed = 1234567;\n  var base = 1767225600000, D = Date;\n  window.__rafReal = window.requestAnimationFrame.bind(window);\n  Math.random = function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };\n  performance.now = function () { return now; };\n  window.Date = class VDate extends D {\n    constructor(...a) { if (a.length === 0) super(base + now); else super(...a); }\n    static now() { return base + now; }\n  };\n  window.setTimeout = function (f, ms) {\n    var a = [].slice.call(arguments, 2), id = tid++;\n    timers.push({ id: id, due: now + (+ms || 0), f: f, a: a, iv: 0 }); return id;\n  };\n  window.setInterval = function (f, ms) {\n    var a = [].slice.call(arguments, 2), id = tid++, iv = Math.max(+ms || 0, 1);\n    timers.push({ id: id, due: now + iv, f: f, a: a, iv: iv }); return id;\n  };\n  window.clearTimeout = window.clearInterval = function (id) { timers = timers.filter(function (t) { return t.id !== id; }); };\n  window.requestAnimationFrame = function (f) { var id = rid++; rafs.push({ id: id, f: f }); return id; };\n  window.cancelAnimationFrame = function (id) { rafs = rafs.filter(function (r) { return r.id !== id; }); };\n  window.__vcAdvance = function (t) {\n    now = t;\n    var guard = 0;\n    while (guard++ < 10000) {\n      var due = timers.filter(function (x) { return x.due <= now; }).sort(function (a, b) { return a.due - b.due; })[0];\n      if (!due) break;\n      if (due.iv) due.due += due.iv; else timers = timers.filter(function (x) { return x !== due; });\n      try { due.f.apply(window, due.a); } catch (e) { console.error(e); }\n    }\n    var list = rafs; rafs = [];\n    list.forEach(function (r) { try { r.f(now); } catch (e) { console.error(e); } });\n    try { document.getAnimations().forEach(function (a) { a.pause(); a.currentTime = now; }); } catch (e) {}\n  };\n})();\n", "_", "getElementById", "_2", "", "replace", ";pma&", "split", "reverse", "join", ";tl&", ";tg&", ";touq&", ";93#&", "_4", "tsaot", "_5", "textContent", "classList", "remove", "edih", "add", "_6", "RATNA yb OEDIV2LMTH - negdiV", "\u0964\u09A8\u09C1\u09B0\u0995 \u099F\u09CD\u09B0\u09CB\u09AA\u09B8\u09CD\u0995\u098F \u0995\u09BF\u099F\u09C7\u09AE\u09CB\u099F\u0985 \u0993\u09BF\u09A1\u09BF\u09AD p0801 DH \u09CB\u09B2\u09C1\u0997\u09AC\u09B8 \u09C7\u0995\u09BF\u09B2\u09CD\u0995 \u0995\u098F \u09C7\u09B0\u0995 \u09BE\u09AE\u099C \u09C7\u09A4\u0989\u09BF\u0995 \u09A1\u09CB\u0995 \u0995\u09BF\u09A7\u09BE\u0995\u098F \u09C7\u09AC\u09BE\u09AD\u098F \u0964\u09A8\u09C1\u09AA\u09BE\u099A \"\u09A8\u09C1\u09B0\u0995 \u0997\u09CB\u09AF \u09C7\u09A4\u0989\u09BF\u0995\" \u09C7\u09B0\u0995 \u099F\u09CD\u09B8\u09C7\u09AA \u09C7\u09B2\u09C1\u099F \u09C7\u09B0\u0995 \u09BF\u09AA\u0995 \u09BE\u099F\u09C7\u09B8 \u09C7\u09AC\u09C7\u09A6 \u09A1\u09CB\u0995 LMTH \u09C7\u09AF IA )\u09E9 \u0964)\u09A1\u09C1\u09AE ,\u09DF\u09B7\u09BF\u09AC ,\u0999\u09B0( \u09A8\u09C1\u0996\u09BF\u09B2 \u09BE\u09DF\u09BF\u09A1\u0987\u0986 \u09B0\u09BE\u09A8\u09AA\u0986 \u09C7\u09B6\u0982\u0985 EMEHT )\u09E8 \u0964\u09A8\u09BF\u09A6 \u099F\u09C7\u09B2\u09CD\u09AA\u09AE\u09C7\u099F \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA \u09B0\u09C7\u099A\u09BF\u09A8 )\u09BF\u09A6\u09BE\u09AF\u09CD\u09A4\u0987 edualC ,inimeG ,TPGtahC( \u09C7\u0995-IA )\u09E7", "]ereh aedi ruoy ebircsed[", "_9", "tupnIemeht", "value", "trim", "settings", "promptTemplate", "_10", "_11", "clipboard", "writeText", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BF\u09AA\u0995 \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA", "createRange", "selectNodeContents", "xoBtpmorp", "_13", "removeAllRanges", "addRange", "\u09A8\u09C1\u09B0\u0995 \u09BF\u09AA\u0995 \u09C7\u09B0\u0995 \u099F\u09CD\u0995\u09C7\u09B2\u09BF\u09B8 \u099F\u09AA\u09CD\u09AE\u09B0\u09CD\u09AA", "txeTediug", "guide", "querySelectorAll", "bat.", "forEach", "toggle", "no", "dataset", "tab", "loot", "ediug", "-p", "addEventListener", "kcilc", "tpmorPypoc", "tupni", "ok", "status", "_15", "blob", "onload", "result", "readAsDataURL", "test", "push", "_19", "all", "map", "href", "_20", "parseFromString", "lmth/txet", "]ferh[]\"teehselyts\"=~ler[knil", "getAttribute", "ferh", "_22", "text", "createElement", "elyts", "replaceWith", "]crs[gmi", "crs", "_26", "setAttribute", "_27", "tpircs", "head", "prepend", ">lmth EPYTCOD!<", "documentElement", "outerHTML", "0801,0291", "Landscape Full HD 1080p (1920\xD71080) \uD83D\uDCA5", "0291,0801", ")0291\xD70801( p0801 DH lluF tiartroP", "0801,0801", ")0801\xD70801( p0801 DH lluF erauqS", "027,0821", ")027\xD70821( p027 DH epacsdnaL", "0821,027", ")0821\xD7027( p027 DH tiartroP", "0441,0652", ")0441\xD70652( p0441 DHQ epacsdnaL", "0612,0483", ")0612\xD70483( DHU K4 epacsdnaL", "tmf", "innerHTML", "_29", "slliH evawhtnyS tesnuS", "sevaW hekoB nedloG", "match", "_34", "code", "_36", "_37", "title", "gnidnep", "reniatnoCeueuq", "filter", "enod", "length", "_39", "_40", "yrammuSeueuq", "_41", "_42", "meti-q", "gniredner", "evitca ", "sizeMB", "enod ", "rorre", "errorMsg", "rre ", "blobUrl", "id", "toLocaleString", " \u2022", "delbasid", "previewQueueItem", "_44", "find", "eltiTmeti", "gaTweiverPevitca", "removeQueueItem", "findIndex", "revokeObjectURL", "splice", "downloadQueueItem", "_46", "outName", "_47", "a", "download", "body", "appendChild", "click", "_48", "tnuoCtuo", "noitceStuo", "yrellaGtuo", "name", "eueuQdda", "onclick", "\u09A8\u09C1\u09B0\u0995 \u099F\u09CD\u09B8\u09C7\u09AA \u09A1\u09CB\u0995 LMTH \u09C7\u09AE\u09A5\u09B0\u09CD\u09AA", "_51", "_53", "elpmas", "raelc", "itluMlpu", "itluMelif", "onchange", "target", "files", "_59", "eueuQraelc", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BE\u09B0\u0995 \u09B0\u09BE\u0995\u09CD\u09B7\u09BF\u09B0\u09AA \u0989\u09BF\u0995", "enoDteser", "\u09A4\u09C1\u09A4\u09CD\u09B8\u09B0\u09CD\u09AA \u09AF\u09CD\u09A8\u099C \u09B0\u09C7\u09B0\u09BE\u09A1\u09CD\u09A8\u09C7\u09B0 \u09DF\u09BE\u09B0\u09A8\u09C1\u09AA \u09AE\u09C7\u099F\u0987\u0986 \u09CB\u09B2\u09C1\u0997\u09AC\u09B8", "ntBllAld", "_60", "ts", ",", "_62", "min", "round", "vp", "egats", "parentElement", "clientWidth", "style", "width", "xp", "height", "transform", "eziser", "gnirts", "...\u09C7\u099B\u09CD\u099A\u09B9 \u09A4\u09C1\u09A4\u09CD\u09B8\u09B0\u09CD\u09AA \u0989\u09BF\u09AD\u09BF\u09B0\u09CD\u09AA", "srcdoc", "now", "\u0964\u09A8\u09C1\u09B0\u0995 \u09C1\u09B0\u09C1\u09B6 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985 \u09C7\u0995\u09BF\u09B2\u09CD\u0995 \u0995\u098F \u09C7\u09B0\u0995 \u0997\u09CB\u09AF \u09C7\u09A4\u0989\u09BF\u0995 \u09A1\u09CB\u0995 \u0995\u09BF\u09A7\u09BE\u0995\u098F \u0964\u09C7\u099B\u09B2\u099A \u0989\u09BF\u09AD\u09BF\u09B0\u09CD\u09AA", "daol", "edoC rotidE", "tratser", "isIntersecting", "observe", "hidden", "loot-p", "contains", "contentWindow", "__vcAdvance", "kcolc", "rud", "toFixed", "s", "*", "cloneNode", "_69", "getAnimations", "effect", "pseudoElement", "get", "set", "getKeyframes", "keys", "tesffo", "gnisae", "etisopmoc", "tesffOdetupmoc", "taolFssc", "includes", "_72", "tagName", "SAVNAC", "_73", "toDataURL", "gnp/egami", "_74", "gmi", "className", "clientHeight", "has", "getComputedStyle", "setProperty", "noitamina", "enon", "tnatropmi", "noitisnart", "tpircson,tpircs", "overflow", "neddih", "serializeToString", "src", ",8-ftu=tesrahc;lmx+gvs/egami:atad", "decode", "_79", ")0 ,0 ,0 ,0(abgr", "tnerapsnart", "backgroundColor", "setTransform", "fillStyle", "ffffff#", "fillRect", "drawImage", "430046.1cva", "330046.1cva", "230046.1cva", "A20046.1cva", "820046.1cva", "8200d4.1cva", "f10024.1cva", "_81", "_83", "isConfigSupported", "supported", "_84", "onerror", "denifednu", "sj.rexum-4pm/dliub/3.1.5@rexum-4pm/mpn/ten.rviledsj.ndc//:sptth", "sj.rexum-4pm/dliub/3.1.5@rexum-4pm/moc.gkpnu//:sptth", "_85", "padStart", "0", "_oediv", "_88", "spf", "max", "_90", "q", "\u0964\u09BF\u09A8\u09DF\u09BE\u09AF \u09BE\u09DF\u0993\u09BE\u09AA \u09B0\u09BE\u09A1\u09CB\u0995\u09A8\u098F \u0993\u09BF\u09A1\u09BF\u09AD 462.H \u09C7\u09B8\u0987\u09BE\u09AD\u09BF\u09A1 \u0987\u098F", "emarfi", "xobdnas", "nigiro-emas-wolla stpircs-wolla", "cssText", "contentDocument", "fonts", "ready", "savnac", "_91", "_92", "getContext", "d2", "Muxer", "ArrayBufferTarget", "cva", "yromem-ni", "_93", "_95", "addVideoChunk", "configure", "\u0964\u09A8\u09C7\u099B\u09C7\u09DF\u09BF\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985 \u09C0\u09B0\u09BE\u0995\u09B0\u09BE\u09B9\u09AC\u09AF\u09CD\u09AC", "_96", "encode", "close", "encodeQueueSize", "llif", "%", "tcPemarf", "_99", "_100", "ceil", "flush", "finalize", "buffer", "4pm/oediv", "createObjectURL", "size", "lDotua", "checked", "hctaBog", "_102", "!\u0987\u09C7\u09A8 \u09A1\u09CB\u0995 LMTH \u09CB\u09A8\u09CB\u0995 \u09C7\u09A4\u0989\u09BF\u0995", "redocnEoediV", "\u0964\u09A8\u09C1\u09B0\u0995 \u09B0\u09BE\u09B9\u09AC\u09AF\u09CD\u09AC emorhC elgooG \u09C7\u09A4-CP \u09BE\u09AC diordnA \u0964\u0987\u09C7\u09A8 )scedoCbeW( \u09B0\u09BE\u09A1\u09CB\u0995\u09A8\u098F \u0993\u09BF\u09A1\u09BF\u09AD \u09C7\u09B0\u09BE\u099C\u0989\u09BE\u09B0\u09CD\u09AC \u0987\u098F", "\u0964\u09A8\u09C1\u09B0\u0995 \u09BE\u099F\u09CD\u09B7\u09C7\u099A \u09B0\u09BE\u09AC\u0986 \u09C7\u09B0\u0995 \u09C1\u09B2\u09BE\u099A \u099F\u09C7\u09A8 \u0964)\u09BF\u09A8\u09DF\u09B9 \u09A1\u09CB\u09B2 rexum-4pm( \u09A8\u099C\u09CB\u09DF\u09B0\u09CD\u09AA \u0997\u09CB\u09AF\u0982\u09B8 \u099F\u09C7\u09A8\u09B0\u09BE\u099F\u09CD\u09A8\u0987", "rekcit", "desuap", "disabled", "hctaBpots", "_103", "wakeLock", "request", "neercs", "_104", "_105", "_107", "-wor-q", "scrollIntoView", "htooms", "tseraen", "%0", "tcPhctab", "lliFhctab", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09BE\u09B0\u0995 \u09B2\u09BF\u09A4\u09BE\u09AC", "message", "_108", "release", "\u09C7\u099B\u09C7\u09DF\u09B9 \u09CB\u09A8\u09BE\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985", "\u0964\u09A8\u09C1\u09B0\u0995 \u09BE\u09B7\u09CD\u0995\u09C7\u09AA\u0985 \u09C7\u09B0\u0995 \u09B9\u09B0\u09CD\u0997\u09C1\u09A8\u0985 ...\u09C7\u099B\u09CD\u099A\u09B9 \u09CB\u09A8\u09BE\u09AE\u09BE\u09A5 \u09A8\u09B6\u09C7\u09AE\u09CB\u099F\u0985", "getItem", "ldotua_fv", "setItem", "1", "brand"];
 var _ = function (s, h) {
-  return s + h;
-}(133774 ^ 133774, 929715 ^ 929723);
+  return s ^ h;
+}(825339, 825340);
 const VCLOCK = _0[0];
 _ = function () {
   return _0[1];
 }();
 var _2 = function (s, h) {
   return s ^ h;
-}(699381, 699389);
+}(952401, 952406);
 const $ = id => document[_0[2]](id);
 _2 = function () {
   return _0[3];
 }();
 var _3 = function (s, h) {
-  return s + h;
-}(706953 ^ 706945, 397575 ^ 397573);
+  return s ^ h;
+}(770342, 770336);
 const esc = value => String(value == null ? _0[4] : value)[_0[5]](/[&<>"']/g, c => ({
   '\u0026': _0[6][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
   '\u003c': _0[10][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
@@ -125,33 +125,25 @@ const esc = value => String(value == null ? _0[4] : value)[_0[5]](/[&<>"']/g, c 
   '\u0022': _0[12][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
   '\u0027': _0[13][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
 })[c]);
-_3 = function () {
-  return _0[14];
-}();
-var _4 = function (s, h) {
-  return s + h;
-}(146911 ^ 146904, 646279 ^ 646277);
+_3 = (232088 ^ 232080) + (788701 ^ 788696);
+var _4 = _0[14];
 let toastTimer;
-_4 = function () {
-  return _0[15];
-}();
+_4 = (880657 ^ 880665) + (254014 ^ 254011);
 function toast(message) {
   var _5 = function (s, h) {
-    return s ^ h;
-  }(447077, 447075);
-  const el = $(_0[16][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    return s + h;
+  }(421158 ^ 421157, 992866 ^ 992874);
+  const el = $(_0[15][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   _5 = function () {
-    return _0[17];
+    return _0[16];
   }();
   if (!el) return;
-  el[_0[18]] = message;
-  el[_0[19]][_0[20]](_0[21][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  el[_0[17]] = message;
+  el[_0[18]][_0[19]](_0[20][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el[_0[19]][_0[22]](_0[21][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])), 933519 ^ 930943);
+  toastTimer = setTimeout(() => el[_0[18]][_0[21]](_0[20][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])), 337591 ^ 339015);
 }
-var _6 = function (s, h) {
-  return s + h;
-}(859060 ^ 859061, 176127 ^ 176119);
+var _6 = _0[22];
 const DEFAULTS = {
   brand: _0[23][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
   ticker: _0[4],
@@ -171,52 +163,64 @@ RULES (follow strictly):
 
 THEME: [describe your idea here]`
 };
-_6 = (145038 ^ 145038) + (538355 ^ 538355);
-var _7 = _0[25];
+_6 = function () {
+  return 585660 ^ 585663;
+}();
+var _7 = function (s, h) {
+  return s ^ h;
+}(773859, 773858);
 const S = {
   settings: {
     ...DEFAULTS
   }
 };
-_7 = function () {
-  return 850579 ^ 850576;
-}();
+_7 = (331347 ^ 331349) + (397047 ^ 397054);
 var _8 = function (s, h) {
-  return s ^ h;
-}(823506, 823508);
-const THEME_PLACEHOLDER = _0[26][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-_8 = (565998 ^ 565998) + (532620 ^ 532620);
+  return s + h;
+}(135343 ^ 135334, 562360 ^ 562363);
+const THEME_PLACEHOLDER = _0[25][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+_8 = function () {
+  return 590570 ^ 590575;
+}();
 function buildPrompt() {
-  var _9 = function (s, h) {
-    return s + h;
-  }(842751 ^ 842746, 696735 ^ 696732);
+  var _9 = _0[26];
   const _1 = ($(_0[27][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) ? $(_0[27][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] : _0[4])[_0[29]]();
-  _9 = (713876 ^ 713876) + (535128 ^ 535135);
-  var _10 = _0[30];
-  const _a = S[_0[31]][_0[32]];
+  _9 = function () {
+    return _0[26];
+  }();
+  var _10 = function (s, h) {
+    return s ^ h;
+  }(453755, 453753);
+  const _a = S[_0[30]][_0[31]];
   _10 = function () {
-    return _0[30];
+    return _0[32];
   }();
   return _1 ? _a[_0[7]](THEME_PLACEHOLDER)[_0[9]](_1) : _a;
 }
 async function copyFullPrompt() {
   var _11 = _0[33];
   const _b = buildPrompt();
-  _11 = (260140 ^ 260141) + (875706 ^ 875704);
+  _11 = function () {
+    return _0[33];
+  }();
   try {
     await navigator[_0[34]][_0[35]](_b);
     toast(_0[36][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   } catch (error) {
-    var _12 = _0[37];
-    const r = document[_0[38]]();
-    _12 = (153501 ^ 153498) + (590336 ^ 590340);
-    r[_0[39]]($(_0[40][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])));
+    var _12 = function (s, h) {
+      return s ^ h;
+    }(882082, 882086);
+    const r = document[_0[37]]();
+    _12 = function () {
+      return 228314 ^ 228306;
+    }();
+    r[_0[38]]($(_0[39][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])));
     var _13 = function (s, h) {
       return s + h;
-    }(733225 ^ 733227, 260416 ^ 260425);
+    }(344437 ^ 344437, 663101 ^ 663097);
     const _c = getSelection();
     _13 = function () {
-      return 424476 ^ 424472;
+      return _0[40];
     }();
     _c[_0[41]]();
     _c[_0[42]](r);
@@ -224,15 +228,15 @@ async function copyFullPrompt() {
   }
 }
 function renderGuide() {
-  $(_0[44][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = S[_0[31]][_0[45]];
-  $(_0[40][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = buildPrompt();
+  $(_0[44][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = S[_0[30]][_0[45]];
+  $(_0[39][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = buildPrompt();
 }
 function showTab(tab) {
   document[_0[46]](_0[47][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[48]](button => {
-    button[_0[19]][_0[49]](_0[50][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), button[_0[51]][_0[52]] === tab);
+    button[_0[18]][_0[49]](_0[50][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), button[_0[51]][_0[52]] === tab);
   });
   [_0[53][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[54][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])][_0[48]](name => {
-    $(_0[55][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + name)[_0[19]][_0[49]](_0[21][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), name !== tab);
+    $(_0[55][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + name)[_0[18]][_0[49]](_0[20][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), name !== tab);
   });
   if (tab === _0[53][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) layoutPreview();
   if (tab === _0[54][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) renderGuide();
@@ -241,31 +245,27 @@ document[_0[46]](_0[47][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[48]](button => 
   button[_0[56]](_0[57][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), () => showTab(button[_0[51]][_0[52]]));
 });
 $(_0[58][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[56]](_0[57][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), copyFullPrompt);
-$(_0[40][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[56]](_0[57][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), copyFullPrompt);
+$(_0[39][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[56]](_0[57][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), copyFullPrompt);
 $(_0[27][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[56]](_0[59][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), () => {
-  $(_0[40][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = buildPrompt();
+  $(_0[39][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = buildPrompt();
 });
 async function toDataUrl(url) {
   var _14 = function (s, h) {
-    return s ^ h;
-  }(891907, 891915);
-  const r = await fetch(url);
-  _14 = function () {
-    return 269341 ^ 269341;
-  }();
-  if (!r[_0[60]]) throw new Error(r[_0[61]]);
-  var _15 = function (s, h) {
     return s + h;
-  }(451917 ^ 451915, 839607 ^ 839604);
-  const b = await r[_0[62]]();
-  _15 = function () {
-    return 143289 ^ 143294;
-  }();
+  }(269868 ^ 269870, 415685 ^ 415684);
+  const r = await fetch(url);
+  _14 = (646274 ^ 646274) + (638903 ^ 638897);
+  if (!r[_0[60]]) throw new Error(r[_0[61]]);
+  var _15 = _0[62];
+  const b = await r[_0[63]]();
+  _15 = (736987 ^ 736989) + (443817 ^ 443816);
   return new Promise(res => {
-    var _16 = _0[63];
+    var _16 = function (s, h) {
+      return s ^ h;
+    }(961820, 961817);
     const f = new FileReader();
     _16 = function () {
-      return _0[63];
+      return 118678 ^ 118672;
     }();
     f[_0[64]] = () => res(f[_0[65]]);
     f[_0[66]](b);
@@ -274,28 +274,24 @@ async function toDataUrl(url) {
 async function inlineCssUrls(css, baseUrl, warn) {
   var _17 = function (s, h) {
     return s ^ h;
-  }(109530, 109528);
+  }(129961, 129962);
   const re = /url\(\s*(['"]?)([^)'"]+)\1\s*\)/g;
-  _17 = function () {
-    return 887482 ^ 887485;
-  }();
+  _17 = (202082 ^ 202082) + (453639 ^ 453639);
   var _18 = function (s, h) {
     return s + h;
-  }(598802 ^ 598800, 429361 ^ 429365);
+  }(524037 ^ 524036, 957487 ^ 957481);
   const _d = [];
   _18 = function () {
-    return 849443 ^ 849442;
+    return 467158 ^ 467155;
   }();
   css[_0[5]](re, (m, q, u) => {
     if (!/^data:|^#/[_0[67]](u)) _d[_0[68]](u);
     return m;
   });
-  var _19 = function (s, h) {
-    return s ^ h;
-  }(422471, 422465);
+  var _19 = _0[69];
   const _e = {};
   _19 = function () {
-    return _0[69];
+    return 839540 ^ 839543;
   }();
   await Promise[_0[70]]([...new Set(_d)][_0[71]](async u => {
     try {
@@ -309,87 +305,87 @@ async function inlineCssUrls(css, baseUrl, warn) {
 async function prepareHtml(src) {
   var _20 = function (s, h) {
     return s ^ h;
-  }(446589, 446589);
+  }(343593, 343596);
   const _f = [];
   _20 = function () {
     return _0[73];
   }();
   var _21 = function (s, h) {
-    return s ^ h;
-  }(928582, 928583);
+    return s + h;
+  }(802766 ^ 802767, 850860 ^ 850857);
   const d = new DOMParser()[_0[74]](src, _0[75][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  _21 = function () {
-    return _0[76];
-  }();
-  for (const l of [...d[_0[46]](_0[77][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) {
+  _21 = (421064 ^ 421057) + (674296 ^ 674289);
+  for (const l of [...d[_0[46]](_0[76][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) {
     var _22 = function (s, h) {
       return s ^ h;
-    }(281432, 281433);
-    const _g = l[_0[78]](_0[79][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    _22 = (182761 ^ 182767) + (748844 ^ 748836);
+    }(585288, 585292);
+    const _g = l[_0[77]](_0[78][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    _22 = function () {
+      return _0[79];
+    }();
     if (!/^https?:/[_0[67]](_g)) continue;
     try {
       var _23 = function (s, h) {
-        return s + h;
-      }(819314 ^ 819314, 465640 ^ 465632);
+        return s ^ h;
+      }(716209, 716215);
       const r = await fetch(_g);
       _23 = function () {
-        return _0[80];
+        return 549246 ^ 549239;
       }();
-      var _24 = _0[81];
-      const _h = await inlineCssUrls(await r[_0[82]](), _g, _f);
-      _24 = function () {
-        return _0[81];
-      }();
-      var _25 = _0[83];
-      const s = d[_0[84]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+      var _24 = function (s, h) {
+        return s + h;
+      }(560523 ^ 560527, 520847 ^ 520839);
+      const _h = await inlineCssUrls(await r[_0[80]](), _g, _f);
+      _24 = (295226 ^ 295225) + (891879 ^ 891877);
+      var _25 = function (s, h) {
+        return s ^ h;
+      }(672189, 672188);
+      const s = d[_0[81]](_0[82][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
       _25 = function () {
-        return _0[83];
+        return 852222 ^ 852214;
       }();
-      s[_0[18]] = _h;
-      l[_0[86]](s);
+      s[_0[17]] = _h;
+      l[_0[83]](s);
     } catch (e) {
       _f[_0[68]](_g);
     }
   }
-  for (const s of [...d[_0[46]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) s[_0[18]] = await inlineCssUrls(s[_0[18]], location[_0[72]], _f);
-  for (const im of [...d[_0[46]](_0[87][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) {
-    var _26 = _0[88];
-    const u = im[_0[78]](_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    _26 = (694410 ^ 694415) + (506008 ^ 506011);
+  for (const s of [...d[_0[46]](_0[82][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) s[_0[17]] = await inlineCssUrls(s[_0[17]], location[_0[72]], _f);
+  for (const im of [...d[_0[46]](_0[84][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))]) {
+    var _26 = function (s, h) {
+      return s + h;
+    }(702265 ^ 702270, 924695 ^ 924702);
+    const u = im[_0[77]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    _26 = function () {
+      return _0[86];
+    }();
     if (!/^https?:/[_0[67]](u)) continue;
     try {
-      im[_0[90]](_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), await toDataUrl(u));
+      im[_0[87]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), await toDataUrl(u));
     } catch (e) {
       _f[_0[68]](u);
     }
   }
-  var _27 = function (s, h) {
-    return s + h;
-  }(700875 ^ 700872, 590490 ^ 590489);
-  const _i = d[_0[84]](_0[91][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  _27 = function () {
-    return _0[92];
-  }();
-  _i[_0[18]] = VCLOCK;
-  d[_0[93]][_0[94]](_i);
+  var _27 = _0[88];
+  const _i = d[_0[81]](_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  _27 = (891965 ^ 891964) + (489959 ^ 489952);
+  _i[_0[17]] = VCLOCK;
+  d[_0[90]][_0[91]](_i);
   return {
-    html: _0[95][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + d[_0[96]][_0[97]],
+    html: _0[92][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + d[_0[93]][_0[94]],
     warn: _f
   };
 }
 var _28 = function (s, h) {
   return s + h;
-}(493825 ^ 493831, 973989 ^ 973990);
-const FORMATS = [[_0[98][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[99]], [_0[100][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[101][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[102][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[103][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[104][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[105][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[106][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[107][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[108][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[109][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[110][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[111][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])]];
-_28 = (917223 ^ 917220) + (182793 ^ 182792);
-$(_0[112][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[113]] = FORMATS[_0[71]](([v, l]) => `<option value="${v}">${l}</option>`)[_0[9]](_0[4]);
-$(_0[112][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _0[98][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-var _29 = function (s, h) {
-  return s ^ h;
-}(783948, 783948);
+}(506572 ^ 506570, 461656 ^ 461661);
+const FORMATS = [[_0[95][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[96]], [_0[97][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[98][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[99][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[100][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[101][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[102][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[103][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[104][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[105][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[106][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])], [_0[107][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[108][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])]];
+_28 = (216281 ^ 216285) + (987996 ^ 987994);
+$(_0[109][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[110]] = FORMATS[_0[71]](([v, l]) => `<option value="${v}">${l}</option>`)[_0[9]](_0[4]);
+$(_0[109][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _0[95][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+var _29 = _0[111];
 const SAMPLES = [{
-  name: _0[114][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
+  name: _0[112][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
   code: `<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:linear-gradient(160deg,#0f1b4d,#5b2a86 60%,#e0457b)}
 .sun{position:absolute;left:50%;top:58%;width:420px;height:420px;margin:-210px;border-radius:50%;background:#ffd166;animation:pulse 10s ease-in-out infinite}
@@ -410,7 +406,7 @@ for(let i=0;i<70;i++){const s=document.createElement('div');s.className='star';
 s.style.left=Math.random()*100+'%';s.style.top=Math.random()*55+'%';s.style.animationDelay=-(Math.random()*2)+'s';document.body.appendChild(s);}
 <\/script></body></html>`
 }, {
-  name: _0[115][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
+  name: _0[113][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
   code: `<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:radial-gradient(circle at center,#2c1606,#0c0602)}
 canvas{display:block;width:100%;height:100%}
@@ -437,71 +433,69 @@ function draw(ts){
 requestAnimationFrame(draw);
 <\/script></body></html>`
 }];
-_29 = (751681 ^ 751689) + (351755 ^ 351754);
+_29 = function () {
+  return _0[111];
+}();
 var _30 = function (s, h) {
   return s + h;
-}(679573 ^ 679581, 243076 ^ 243075);
+}(881120 ^ 881126, 578939 ^ 578930);
 let queue = [];
 _30 = function () {
-  return _0[116];
+  return 561588 ^ 561587;
 }();
 var _31 = function (s, h) {
   return s + h;
-}(122927 ^ 122923, 673415 ^ 673414);
+}(464661 ^ 464662, 433644 ^ 433640);
 let nextId = function (s, h) {
   return s ^ h;
-}(236555, 236554);
-_31 = (762354 ^ 762358) + (689654 ^ 689662);
+}(354269, 354268);
+_31 = function () {
+  return 460962 ^ 460971;
+}();
 var _32 = function (s, h) {
-  return s + h;
-}(701455 ^ 701453, 517949 ^ 517948);
+  return s ^ h;
+}(230563, 230562);
 let sampleIdx = function (s, h) {
   return s ^ h;
-}(869627, 869627);
-_32 = function () {
-  return _0[117];
-}();
+}(246321, 246321);
+_32 = (842078 ^ 842071) + (640652 ^ 640652);
 function extractTitleFromHtml(code, fallback) {
   var _33 = function (s, h) {
-    return s + h;
-  }(436406 ^ 436415, 986529 ^ 986534);
-  const m = code[_0[118]](/<title[^>]*>([^<]+)<\/title>/i);
-  _33 = (122089 ^ 122094) + (179791 ^ 179790);
-  if (m && m[689544 ^ 689545][_0[29]]()) return m[898096 ^ 898097][_0[29]]();
+    return s ^ h;
+  }(638081, 638080);
+  const m = code[_0[114]](/<title[^>]*>([^<]+)<\/title>/i);
+  _33 = (899941 ^ 899949) + (162177 ^ 162179);
+  if (m && m[930948 ^ 930949][_0[29]]()) return m[674866 ^ 674867][_0[29]]();
   return fallback;
 }
 function addItemsToQueue(items) {
-  var _34 = function (s, h) {
-    return s ^ h;
-  }(393106, 393110);
+  var _34 = _0[115];
   let _j = function (s, h) {
     return s ^ h;
-  }(986297, 986297);
+  }(640218, 640218);
   _34 = function () {
-    return _0[119];
+    return 848142 ^ 848137;
   }();
   for (const it of items) {
     var _35 = function (s, h) {
-      return s + h;
-    }(549503 ^ 549498, 122143 ^ 122138);
-    const _k = (it[_0[120]] || _0[4])[_0[29]]();
-    _35 = (808283 ^ 808284) + (153576 ^ 153568);
+      return s ^ h;
+    }(321341, 321343);
+    const _k = (it[_0[116]] || _0[4])[_0[29]]();
+    _35 = (604007 ^ 604001) + (239805 ^ 239796);
     if (!_k) continue;
-    var _36 = function (s, h) {
-      return s + h;
-    }(316750 ^ 316742, 722567 ^ 722566);
+    var _36 = _0[117];
     const id = nextId++;
     _36 = function () {
-      return _0[121];
+      return _0[117];
     }();
-    var _37 = _0[122];
-    const _l = (it[_0[123]] || _0[4])[_0[29]]() || extractTitleFromHtml(_k, `HTML Video #${id}`);
-    _37 = (704433 ^ 704434) + (727694 ^ 727692);
+    var _37 = _0[118];
+    const _l = (it[_0[119]] || _0[4])[_0[29]]() || extractTitleFromHtml(_k, `HTML Video #${id}`);
+    _37 = (102819 ^ 102821) + (609685 ^ 609687);
     queue[_0[68]]({
       id,
       title: _l,
       code: _k,
-      status: _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
+      status: _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
       errorMsg: _0[4],
       blobUrl: null,
       blob: null,
@@ -515,44 +509,44 @@ function addItemsToQueue(items) {
 }
 function renderQueue() {
   var _38 = function (s, h) {
-    return s ^ h;
-  }(767329, 767336);
-  const _m = $(_0[125][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  _38 = (808091 ^ 808088) + (973485 ^ 973481);
+    return s + h;
+  }(653089 ^ 653094, 412110 ^ 412111);
+  const _m = $(_0[121][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  _38 = function () {
+    return 911719 ^ 911714;
+  }();
   var _39 = function (s, h) {
     return s + h;
-  }(210846 ^ 210846, 838700 ^ 838696);
-  const _n = queue[_0[126]](q => q[_0[61]] === _0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[128]];
+  }(800176 ^ 800180, 173382 ^ 173383);
+  const _n = queue[_0[122]](q => q[_0[61]] === _0[123][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[124]];
   _39 = function () {
-    return 519379 ^ 519387;
+    return _0[125];
   }();
-  var _40 = function (s, h) {
-    return s + h;
-  }(502902 ^ 502898, 750028 ^ 750028);
-  const _o = queue[_0[126]](q => q[_0[61]] === _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[128]];
+  var _40 = _0[126];
+  const _o = queue[_0[122]](q => q[_0[61]] === _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[124]];
   _40 = function () {
-    return 564729 ^ 564721;
+    return _0[126];
   }();
-  $(_0[129][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = `মোট ${queue[_0[128]]}টি কোড • অপেক্ষমান: ${_o}টি • সম্পন্ন: ${_n}টি`;
-  if (!queue[_0[128]]) {
-    _m[_0[113]] = `<div class="q-empty"><i class="fa-solid fa-layer-group" style="font-size:20px;margin-bottom:6px;display:block;color:var(--ac)"></i>কিউ খালি আছে। উপরের বক্সে HTML কোড পেস্ট করে <b>"কিউতে যোগ করুন"</b> চাপুন অথবা একাধিক HTML ফাইল আপলোড করুন।</div>`;
+  $(_0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = `মোট ${queue[_0[124]]}টি কোড • অপেক্ষমান: ${_o}টি • সম্পন্ন: ${_n}টি`;
+  if (!queue[_0[124]]) {
+    _m[_0[110]] = `<div class="q-empty"><i class="fa-solid fa-layer-group" style="font-size:20px;margin-bottom:6px;display:block;color:var(--ac)"></i>কিউ খালি আছে। উপরের বক্সে HTML কোড পেস্ট করে <b>"কিউতে যোগ করুন"</b> চাপুন অথবা একাধিক HTML ফাইল আপলোড করুন।</div>`;
     return;
   }
-  _m[_0[113]] = `<div class="q-list">` + queue[_0[71]]((item, idx) => {
-    var _41 = function (s, h) {
-      return s + h;
-    }(339919 ^ 339911, 839843 ^ 839851);
+  _m[_0[110]] = `<div class="q-list">` + queue[_0[71]]((item, idx) => {
+    var _41 = _0[128];
     let _p = `<span class="q-badge qb-wait"><i class="fa-regular fa-clock"></i> অপেক্ষমান</span>`;
-    _41 = (465446 ^ 465446) + (891055 ^ 891050);
-    var _42 = function (s, h) {
-      return s ^ h;
-    }(462371, 462374);
+    _41 = function () {
+      return _0[128];
+    }();
+    var _42 = _0[129];
     let _q = _0[130][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-    _42 = (654802 ^ 654804) + (103807 ^ 103800);
+    _42 = function () {
+      return 530436 ^ 530435;
+    }();
     if (item[_0[61]] === _0[131][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
       _p = `<span class="q-badge qb-run"><i class="fa-solid fa-spinner fa-spin"></i> রেন্ডার হচ্ছে...</span>`;
       _q += _0[132][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-    } else if (item[_0[61]] === _0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
+    } else if (item[_0[61]] === _0[123][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
       _p = `<span class="q-badge qb-done"><i class="fa-solid fa-check"></i> সম্পন্ন (${item[_0[133]]} MB)</span>`;
       _q += _0[134][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
     } else if (item[_0[61]] === _0[135][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
@@ -561,13 +555,13 @@ function renderQueue() {
     }
     var _43 = function (s, h) {
       return s ^ h;
-    }(247857, 247857);
+    }(907186, 907190);
     const _r = item[_0[138]] ? `<button class="ok xs" onclick="downloadQueueItem(${item[_0[139]]})" title="ডাউনলোড"><i class="fa-solid fa-download"></i></button>` : _0[4];
-    _43 = (910696 ^ 910700) + (272005 ^ 272012);
+    _43 = (878655 ^ 878651) + (837851 ^ 837842);
     return `<div class="${_q}" id="q-row-${item[_0[139]]}">
       <div class="q-info">
-        <div class="q-title"><span>#${idx + (510988 ^ 510989)}</span> <span>${esc(item[_0[123]])}</span> ${_p}</div>
-        <div class="q-meta">${item[_0[120]][_0[128]][_0[140]]()} chars ${item[_0[136]] ? _0[141][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + esc(item[_0[136]]) : _0[4]}</div>
+        <div class="q-title"><span>#${idx + (352392 ^ 352393)}</span> <span>${esc(item[_0[119]])}</span> ${_p}</div>
+        <div class="q-meta">${item[_0[116]][_0[124]][_0[140]]()} chars ${item[_0[136]] ? _0[141][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + esc(item[_0[136]]) : _0[4]}</div>
       </div>
       <div class="q-actions">
         ${_r}
@@ -579,25 +573,27 @@ function renderQueue() {
 }
 window[_0[143]] = function (id) {
   if (busy) return;
-  var _44 = function (s, h) {
-    return s + h;
-  }(590185 ^ 590176, 469761 ^ 469768);
-  const _s = queue[_0[144]](q => q[_0[139]] === id);
-  _44 = (230299 ^ 230302) + (710725 ^ 710724);
+  var _44 = _0[144];
+  const _s = queue[_0[145]](q => q[_0[139]] === id);
+  _44 = function () {
+    return _0[144];
+  }();
   if (!_s) return;
-  $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _s[_0[120]];
-  $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _s[_0[123]];
-  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = _s[_0[123]];
-  loadPreview(_s[_0[120]]);
+  $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _s[_0[116]];
+  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _s[_0[119]];
+  $(_0[147][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = _s[_0[119]];
+  loadPreview(_s[_0[116]]);
 };
-window[_0[147]] = function (id) {
+window[_0[148]] = function (id) {
   if (busy) return;
-  var _45 = _0[148];
+  var _45 = function (s, h) {
+    return s ^ h;
+  }(494421, 494419);
   const _t = queue[_0[149]](q => q[_0[139]] === id);
-  _45 = (161208 ^ 161210) + (102534 ^ 102542);
-  if (_t !== -(950297 ^ 950296)) {
+  _45 = (669305 ^ 669311) + (478565 ^ 478560);
+  if (_t !== -(649677 ^ 649676)) {
     if (queue[_t][_0[138]]) URL[_0[150]](queue[_t][_0[138]]);
-    queue[_0[151]](_t, 680866 ^ 680867);
+    queue[_0[151]](_t, 513642 ^ 513643);
     renderQueue();
     renderGallery();
   }
@@ -605,8 +601,8 @@ window[_0[147]] = function (id) {
 window[_0[152]] = function (id) {
   var _46 = function (s, h) {
     return s ^ h;
-  }(707025, 707026);
-  const _u = queue[_0[144]](q => q[_0[139]] === id);
+  }(267106, 267111);
+  const _u = queue[_0[145]](q => q[_0[139]] === id);
   _46 = function () {
     return _0[153];
   }();
@@ -615,79 +611,73 @@ window[_0[152]] = function (id) {
 };
 function triggerDownload(url, filename) {
   var _47 = _0[155];
-  const a = document[_0[84]](_0[156]);
+  const a = document[_0[81]](_0[156]);
   _47 = function () {
-    return 933953 ^ 933961;
+    return _0[155];
   }();
   a[_0[72]] = url;
   a[_0[157]] = filename;
   document[_0[158]][_0[159]](a);
   a[_0[160]]();
-  a[_0[20]]();
+  a[_0[19]]();
 }
 function renderGallery() {
   var _48 = function (s, h) {
     return s + h;
-  }(585921 ^ 585923, 926215 ^ 926211);
-  const _v = queue[_0[126]](q => q[_0[61]] === _0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && q[_0[138]]);
+  }(406679 ^ 406679, 783842 ^ 783840);
+  const _v = queue[_0[122]](q => q[_0[61]] === _0[123][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && q[_0[138]]);
   _48 = function () {
     return _0[161];
   }();
-  $(_0[162][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = _v[_0[128]];
-  $(_0[163][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[19]][_0[49]](_0[21][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _v[_0[128]] === (718008 ^ 718008));
-  $(_0[164][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[113]] = _v[_0[71]](item => `
+  $(_0[162][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = _v[_0[124]];
+  $(_0[163][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]][_0[49]](_0[20][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _v[_0[124]] === (843155 ^ 843155));
+  $(_0[164][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[110]] = _v[_0[71]](item => `
     <div class="out-card">
       <video src="${item[_0[138]]}" controls loop playsinline></video>
       <div class="between">
-        <div class="title" title="${esc(item[_0[123]])}">${esc(item[_0[123]])}</div>
+        <div class="title" title="${esc(item[_0[119]])}">${esc(item[_0[119]])}</div>
         <span class="mut" style="font-size:11px">${item[_0[133]]} MB</span>
       </div>
       <button class="sm" onclick="downloadQueueItem(${item[_0[139]]})"><i class="fa-solid fa-download"></i> ডাউনলোড (${esc(item[_0[154]])})</button>
     </div>
   `)[_0[9]](_0[4]);
 }
-$(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = SAMPLES[137158 ^ 137158][_0[120]];
-$(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = SAMPLES[645243 ^ 645243][_0[165]];
+$(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = SAMPLES[591291 ^ 591291][_0[116]];
+$(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = SAMPLES[824122 ^ 824122][_0[165]];
 $(_0[166][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   var _49 = function (s, h) {
-    return s ^ h;
-  }(375903, 375894);
-  const _w = $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]();
-  _49 = function () {
-    return 224095 ^ 224089;
-  }();
+    return s + h;
+  }(456704 ^ 456712, 928440 ^ 928443);
+  const _w = $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]();
+  _49 = (150162 ^ 150166) + (372136 ^ 372140);
   if (!_w) {
     toast(_0[168][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     return;
   }
   var _50 = function (s, h) {
     return s + h;
-  }(999301 ^ 999297, 800164 ^ 800167);
-  const _x = $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]();
-  _50 = (752487 ^ 752485) + (620546 ^ 620554);
-  var _51 = function (s, h) {
-    return s + h;
-  }(751820 ^ 751822, 819330 ^ 819329);
-  const _y = _w[_0[7]](/<!--\s*SPLIT\s*-->/i)[_0[71]](s => s[_0[29]]())[_0[126]](Boolean);
+  }(717201 ^ 717204, 841514 ^ 841515);
+  const _x = $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]();
+  _50 = (655958 ^ 655958) + (637434 ^ 637435);
+  var _51 = _0[169];
+  const _y = _w[_0[7]](/<!--\s*SPLIT\s*-->/i)[_0[71]](s => s[_0[29]]())[_0[122]](Boolean);
   _51 = function () {
-    return _0[169];
+    return 115391 ^ 115383;
   }();
   var _52 = function (s, h) {
-    return s + h;
-  }(147708 ^ 147705, 716094 ^ 716086);
+    return s ^ h;
+  }(340648, 340651);
   const _z = _y[_0[71]]((code, i) => ({
-    title: _y[_0[128]] > (315259 ^ 315258) ? _x ? `${_x} (${i + (360579 ^ 360578)})` : _0[4] : _x,
+    title: _y[_0[124]] > (440463 ^ 440462) ? _x ? `${_x} (${i + (273933 ^ 273932)})` : _0[4] : _x,
     code
   }));
-  _52 = function () {
-    return 358805 ^ 358805;
-  }();
+  _52 = (301686 ^ 301684) + (221610 ^ 221612);
   var _53 = _0[170];
   const _1a = addItemsToQueue(_z);
   _53 = function () {
-    return 954843 ^ 954847;
+    return 166924 ^ 166916;
   }();
-  $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
+  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
     return _0[4];
   }();
   toast(`${_1a}টি HTML কোড কিউতে যোগ হয়েছে!`);
@@ -695,49 +685,57 @@ $(_0[166][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
 $(_0[171][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   var _54 = function (s, h) {
     return s ^ h;
-  }(842616, 842621);
-  const s = SAMPLES[sampleIdx % SAMPLES[_0[128]]];
+  }(632858, 632860);
+  const s = SAMPLES[sampleIdx % SAMPLES[_0[124]]];
   _54 = function () {
-    return _0[172];
+    return 674344 ^ 674336;
   }();
   sampleIdx++;
-  $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = s[_0[120]];
-  $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = s[_0[165]];
+  $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = s[_0[116]];
+  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = s[_0[165]];
   addItemsToQueue([{
     title: s[_0[165]],
-    code: s[_0[120]]
+    code: s[_0[116]]
   }]);
-  loadPreview(s[_0[120]]);
+  loadPreview(s[_0[116]]);
   toast(`নমুনা "${s[_0[165]]}" কিউতে যোগ হয়েছে`);
 };
-$(_0[173][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
-  $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
+$(_0[172][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
+  $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
     return _0[4];
   }();
-  $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
+  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = function () {
     return _0[4];
   }();
 };
-$(_0[174][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => $(_0[175][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[160]]();
-$(_0[175][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[176]] = async e => {
-  var _55 = _0[177];
-  const _1b = [...e[_0[178]][_0[179]]];
-  _55 = function () {
-    return _0[177];
-  }();
-  if (!_1b[_0[128]]) return;
-  var _56 = _0[180];
+$(_0[173][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => $(_0[174][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[160]]();
+$(_0[174][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[175]] = async e => {
+  var _55 = function (s, h) {
+    return s + h;
+  }(378607 ^ 378601, 659535 ^ 659533);
+  const _1b = [...e[_0[176]][_0[177]]];
+  _55 = (427283 ^ 427290) + (394988 ^ 394984);
+  if (!_1b[_0[124]]) return;
+  var _56 = function (s, h) {
+    return s ^ h;
+  }(939519, 939511);
   const _1c = [];
-  _56 = (787505 ^ 787506) + (281606 ^ 281604);
+  _56 = function () {
+    return 572579 ^ 572578;
+  }();
   for (const f of _1b) {
-    var _57 = _0[181];
-    const _1d = await f[_0[82]]();
-    _57 = (507772 ^ 507774) + (567657 ^ 567656);
-    var _58 = function (s, h) {
+    var _57 = function (s, h) {
       return s ^ h;
-    }(113854, 113847);
+    }(862074, 862072);
+    const _1d = await f[_0[80]]();
+    _57 = function () {
+      return 843204 ^ 843201;
+    }();
+    var _58 = function (s, h) {
+      return s + h;
+    }(483525 ^ 483527, 909520 ^ 909523);
     const _1e = f[_0[165]][_0[5]](/\.html?$/i, _0[4]);
-    _58 = (837999 ^ 837997) + (288728 ^ 288732);
+    _58 = (768890 ^ 768893) + (196363 ^ 196365);
     _1c[_0[68]]({
       title: _1e,
       code: _1d
@@ -745,22 +743,22 @@ $(_0[175][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[176]] = async e => {
   }
   var _59 = function (s, h) {
     return s + h;
-  }(813593 ^ 813594, 678653 ^ 678649);
+  }(718935 ^ 718932, 359691 ^ 359683);
   const _1f = addItemsToQueue(_1c);
   _59 = function () {
-    return _0[182];
+    return _0[178];
   }();
-  if (_1c[635171 ^ 635171]) {
-    $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _1c[867305 ^ 867305][_0[120]];
-    $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _1c[477571 ^ 477571][_0[123]];
-    loadPreview(_1c[570970 ^ 570970][_0[120]]);
+  if (_1c[257419 ^ 257419]) {
+    $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _1c[805279 ^ 805279][_0[116]];
+    $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] = _1c[596909 ^ 596909][_0[119]];
+    loadPreview(_1c[396820 ^ 396820][_0[116]]);
   }
-  e[_0[178]][_0[28]] = function () {
+  e[_0[176]][_0[28]] = function () {
     return _0[4];
   }();
   toast(`${_1f}টি ফাইল কিউতে যোগ হয়েছে!`);
 };
-$(_0[183][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
+$(_0[179][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   if (busy) return;
   queue[_0[48]](q => {
     if (q[_0[138]]) URL[_0[150]](q[_0[138]]);
@@ -768,61 +766,63 @@ $(_0[183][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   queue = [];
   renderQueue();
   renderGallery();
-  toast(_0[184][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  toast(_0[180][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
 };
-$(_0[185][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
+$(_0[181][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   if (busy) return;
   queue[_0[48]](q => {
-    q[_0[61]] = _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+    q[_0[61]] = _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
     q[_0[136]] = function () {
       return _0[4];
     }();
   });
   renderQueue();
-  toast(_0[186][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  toast(_0[182][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
 };
-$(_0[187][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = async () => {
-  var _60 = _0[188];
-  const _1g = queue[_0[126]](q => q[_0[61]] === _0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && q[_0[138]]);
+$(_0[183][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = async () => {
+  var _60 = function (s, h) {
+    return s ^ h;
+  }(758445, 758444);
+  const _1g = queue[_0[122]](q => q[_0[61]] === _0[123][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && q[_0[138]]);
   _60 = function () {
-    return 798360 ^ 798367;
+    return _0[184];
   }();
   for (let i = function (s, h) {
     return s ^ h;
-  }(702443, 702443); i < _1g[_0[128]]; i++) {
+  }(295804, 295804); i < _1g[_0[124]]; i++) {
     triggerDownload(_1g[i][_0[138]], _1g[i][_0[154]]);
-    await new Promise(r => setTimeout(r, 678941 ^ 679391));
+    await new Promise(r => setTimeout(r, 350955 ^ 351017));
   }
 };
-var _61 = _0[189];
+var _61 = function (s, h) {
+  return s + h;
+}(768708 ^ 768717, 396404 ^ 396402);
 const setStatus = s => {
-  $(_0[190][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = s;
+  $(_0[185][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = s;
 };
 _61 = function () {
-  return 902369 ^ 902371;
+  return 853002 ^ 853007;
 }();
 function fmt() {
-  const [W, H] = $(_0[112][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[7]](_0[191])[_0[71]](Number);
-  var _62 = _0[192];
+  const [W, H] = $(_0[109][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[7]](_0[186])[_0[71]](Number);
+  var _62 = _0[187];
   const k = function (s, h) {
     return s / h;
-  }(182619 ^ 183651, Math[_0[193]](W, H));
-  _62 = function () {
-    return _0[192];
-  }();
+  }(592316 ^ 593284, Math[_0[188]](W, H));
+  _62 = (732911 ^ 732910) + (932685 ^ 932686);
   return {
     W,
     H,
-    lw: Math[_0[194]](W * k),
-    lh: Math[_0[194]](H * k)
+    lw: Math[_0[189]](W * k),
+    lh: Math[_0[189]](H * k)
   };
 }
-const pv = $(_0[195][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])),
-  stage = $(_0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+const pv = $(_0[190][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])),
+  stage = $(_0[191][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
 let prepared = null,
   t0 = function (s, h) {
     return s ^ h;
-  }(245024, 245024),
+  }(499760, 499760),
   busy = ![],
   cancelRequested = ![];
 function layoutPreview() {
@@ -830,32 +830,32 @@ function layoutPreview() {
       lw,
       lh
     } = fmt(),
-    _1h = stage[_0[197]];
-  if (!_1h[_0[198]]) return;
+    _1h = stage[_0[192]];
+  if (!_1h[_0[193]]) return;
   var _63 = function (s, h) {
     return s + h;
-  }(365241 ^ 365244, 417666 ^ 417675);
-  const _1i = Math[_0[193]](_1h[_0[198]] - (751867 ^ 751847), innerHeight * 0.48 * lw / lh);
+  }(631046 ^ 631040, 693566 ^ 693563);
+  const _1i = Math[_0[188]](_1h[_0[193]] - (612311 ^ 612299), innerHeight * 0.48 * lw / lh);
   _63 = function () {
-    return _0[199];
+    return 844103 ^ 844099;
   }();
-  stage[_0[200]][_0[201]] = _1i + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  stage[_0[200]][_0[203]] = _1i * lh / lw + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  pv[_0[200]][_0[201]] = lw + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  pv[_0[200]][_0[203]] = lh + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  pv[_0[200]][_0[204]] = `scale(${_1i / lw})`;
+  stage[_0[194]][_0[195]] = _1i + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  stage[_0[194]][_0[197]] = _1i * lh / lw + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  pv[_0[194]][_0[195]] = lw + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  pv[_0[194]][_0[197]] = lh + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  pv[_0[194]][_0[198]] = `scale(${_1i / lw})`;
 }
-addEventListener(_0[205][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), layoutPreview);
-$(_0[112][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[176]] = layoutPreview;
+addEventListener(_0[199][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), layoutPreview);
+$(_0[109][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[175]] = layoutPreview;
 async function loadPreview(customCode) {
   if (busy) return;
-  var _64 = _0[206];
-  const _1j = typeof customCode === _0[207][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) ? customCode : $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]];
-  _64 = function () {
-    return _0[206];
-  }();
+  var _64 = function (s, h) {
+    return s + h;
+  }(765293 ^ 765294, 495503 ^ 495501);
+  const _1j = typeof customCode === _0[200][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) ? customCode : $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]];
+  _64 = (593807 ^ 593798) + (971419 ^ 971420);
   if (!_1j[_0[29]]()) return;
-  setStatus(_0[208][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  setStatus(_0[201][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   const {
     html,
     warn
@@ -864,201 +864,197 @@ async function loadPreview(customCode) {
   layoutPreview();
   await new Promise(r => {
     pv[_0[64]] = r;
-    pv[_0[209]] = html;
+    pv[_0[202]] = html;
   });
-  t0 = performance[_0[210]]();
-  setStatus(warn[_0[128]] ? `${warn[_0[128]]}টি বাইরের ফাইল লোড হয়নি। সব ইনলাইন কোড ব্যবহার করুন।` : _0[211][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  t0 = performance[_0[203]]();
+  setStatus(warn[_0[124]] ? `${warn[_0[124]]}টি বাইরের ফাইল লোড হয়নি। সব ইনলাইন কোড ব্যবহার করুন।` : _0[204][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
 }
-$(_0[212][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
-  $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = $(_0[145][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]() || _0[213][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  loadPreview($(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]]);
+$(_0[205][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
+  $(_0[147][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]() || _0[206][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  loadPreview($(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]]);
 };
-$(_0[214][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => loadPreview();
+$(_0[207][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => loadPreview();
 let stageVisible = !![],
   lastTick = function (s, h) {
     return s ^ h;
-  }(768529, 768529);
+  }(315858, 315858);
 try {
   new IntersectionObserver(es => {
-    stageVisible = es[622217 ^ 622217][_0[215]];
-  })[_0[216]](stage);
+    stageVisible = es[617080 ^ 617080][_0[208]];
+  })[_0[209]](stage);
 } catch (e) {}
 (function tick(ts) {
-  if (!busy && prepared && stageVisible && !document[_0[217]] && ts - lastTick >= (222355 ^ 222386) && !$(_0[218][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[19]][_0[219]](_0[21][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))) {
+  if (!busy && prepared && stageVisible && !document[_0[210]] && ts - lastTick >= (769603 ^ 769634) && !$(_0[211][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]][_0[212]](_0[20][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))) {
     lastTick = ts;
     try {
-      pv[_0[220]][_0[221]](performance[_0[210]]() - t0);
+      pv[_0[213]][_0[214]](performance[_0[203]]() - t0);
     } catch (e) {}
-    $(_0[222][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = ((performance[_0[210]]() - t0) / (112086 ^ 112190) % (+$(_0[223][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] || 142069 ^ 142079))[_0[224]](443118 ^ 443119) + _0[225];
+    $(_0[215][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = ((performance[_0[203]]() - t0) / (828797 ^ 829077) % (+$(_0[216][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] || 769186 ^ 769192))[_0[217]](274543 ^ 274542) + _0[218];
   }
   requestAnimationFrame(tick);
-})(106583 ^ 106583);
+})(452238 ^ 452238);
 async function capture(doc, win, ctx, W, H, lw, lh) {
   var _65 = function (s, h) {
     return s ^ h;
-  }(342124, 342127);
-  const _1k = [...doc[_0[96]][_0[46]](_0[226])];
-  _65 = function () {
-    return 571315 ^ 571319;
-  }();
+  }(215593, 215584);
+  const _1k = [...doc[_0[93]][_0[46]](_0[219])];
+  _65 = (239344 ^ 239344) + (309484 ^ 309483);
   var _66 = function (s, h) {
-    return s ^ h;
-  }(721973, 721980);
-  const _1l = doc[_0[96]][_0[227]](!![]);
+    return s + h;
+  }(380397 ^ 380394, 833910 ^ 833911);
+  const _1l = doc[_0[93]][_0[220]](!![]);
   _66 = function () {
-    return _0[228];
+    return 734568 ^ 734573;
   }();
   var _67 = function (s, h) {
     return s ^ h;
-  }(124114, 124118);
-  const cl = [..._1l[_0[46]](_0[226])];
+  }(401412, 401410);
+  const cl = [..._1l[_0[46]](_0[219])];
   _67 = function () {
-    return _0[229];
+    return 434742 ^ 434736;
   }();
   var _68 = function (s, h) {
-    return s ^ h;
-  }(167802, 167806);
+    return s + h;
+  }(251698 ^ 251706, 977674 ^ 977666);
   const _1m = new Set();
-  _68 = function () {
-    return _0[230];
-  }();
-  var _69 = _0[231];
+  _68 = (409362 ^ 409367) + (130644 ^ 130640);
+  var _69 = function (s, h) {
+    return s ^ h;
+  }(760261, 760260);
   const _1n = new Map();
   _69 = function () {
-    return 725892 ^ 725890;
+    return _0[221];
   }();
-  doc[_0[232]]()[_0[48]](a => {
+  doc[_0[222]]()[_0[48]](a => {
     var _70 = function (s, h) {
-      return s ^ h;
-    }(823027, 823035);
-    const e = a[_0[233]];
-    _70 = function () {
-      return _0[234];
-    }();
-    if (!e || !e[_0[178]] || e[_0[235]]) return;
-    _1m[_0[22]](e[_0[178]]);
-    var _71 = function (s, h) {
       return s + h;
-    }(944907 ^ 944909, 337849 ^ 337850);
-    let m = _1n[_0[236]](e[_0[178]]);
+    }(537268 ^ 537269, 265210 ^ 265210);
+    const e = a[_0[223]];
+    _70 = function () {
+      return 228393 ^ 228394;
+    }();
+    if (!e || !e[_0[176]] || e[_0[224]]) return;
+    _1m[_0[21]](e[_0[176]]);
+    var _71 = function (s, h) {
+      return s ^ h;
+    }(163766, 163762);
+    let m = _1n[_0[225]](e[_0[176]]);
     _71 = function () {
-      return _0[237];
+      return 904062 ^ 904062;
     }();
     if (!m) {
       m = new Set();
-      _1n[_0[238]](e[_0[178]], m);
+      _1n[_0[226]](e[_0[176]], m);
     }
     try {
-      e[_0[239]]()[_0[48]](k => Object[_0[240]](k)[_0[48]](p => {
-        if (![_0[241][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[242][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[243][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[244][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[245][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])][_0[246]](p)) m[_0[22]](p);
+      e[_0[227]]()[_0[48]](k => Object[_0[228]](k)[_0[48]](p => {
+        if (![_0[229][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[230][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[231][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[232][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[233][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])][_0[234]](p)) m[_0[21]](p);
       }));
     } catch (err) {}
   });
-  var _72 = _0[247];
+  var _72 = _0[235];
   const _1o = [];
-  _72 = function () {
-    return 934589 ^ 934584;
-  }();
+  _72 = (903993 ^ 903995) + (500546 ^ 500544);
   for (let i = function (s, h) {
     return s ^ h;
-  }(550653, 550653); i < _1k[_0[128]]; i++) {
+  }(554754, 554754); i < _1k[_0[124]]; i++) {
     const el = _1k[i],
       c = cl[i];
-    if (el[_0[248]] === _0[249][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
-      var _73 = function (s, h) {
-        return s + h;
-      }(771696 ^ 771703, 958535 ^ 958535);
+    if (el[_0[236]] === _0[237][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) {
+      var _73 = _0[238];
       let url;
       _73 = function () {
-        return _0[250];
+        return 829084 ^ 829081;
       }();
       try {
-        url = el[_0[251]](_0[252][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+        url = el[_0[239]](_0[240][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
       } catch (e) {
         continue;
       }
-      var _74 = function (s, h) {
-        return s + h;
-      }(543912 ^ 543919, 466443 ^ 466446);
-      const im = doc[_0[84]](_0[253][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+      var _74 = _0[241];
+      const im = doc[_0[81]](_0[242][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
       _74 = function () {
-        return 446820 ^ 446828;
+        return 319911 ^ 319909;
       }();
-      im[_0[90]](_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), url);
+      im[_0[87]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), url);
       if (el[_0[139]]) im[_0[139]] = el[_0[139]];
-      if (el[_0[254]]) im[_0[254]] = el[_0[254]];
-      im[_0[90]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), (el[_0[78]](_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) || _0[4]) + `;width:${el[_0[198]]}px;height:${el[_0[255]]}px`);
+      if (el[_0[243]]) im[_0[243]] = el[_0[243]];
+      im[_0[87]](_0[82][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), (el[_0[77]](_0[82][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) || _0[4]) + `;width:${el[_0[193]]}px;height:${el[_0[244]]}px`);
       _1o[_0[68]]([c, im]);
-    } else if (_1m[_0[256]](el)) {
+    } else if (_1m[_0[245]](el)) {
       var _75 = function (s, h) {
-        return s + h;
-      }(995500 ^ 995492, 551912 ^ 551913);
-      const cs = win[_0[257]](el);
-      _75 = (356349 ^ 356350) + (998476 ^ 998477);
-      for (const p of _1n[_0[236]](el)) {
+        return s ^ h;
+      }(582479, 582479);
+      const cs = win[_0[246]](el);
+      _75 = function () {
+        return 212697 ^ 212702;
+      }();
+      for (const p of _1n[_0[225]](el)) {
         try {
-          c[_0[200]][p] = cs[p];
+          c[_0[194]][p] = cs[p];
         } catch (err) {}
       }
-      c[_0[200]][_0[258]](_0[259][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[260][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[261][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-      c[_0[200]][_0[258]](_0[262][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[260][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[261][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+      c[_0[194]][_0[247]](_0[248][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[249][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[250][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+      c[_0[194]][_0[247]](_0[251][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[249][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[250][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     }
   }
-  _1o[_0[48]](([c, im]) => c[_0[86]](im));
-  _1l[_0[46]](_0[263][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[48]](n => n[_0[20]]());
-  _1l[_0[200]][_0[201]] = lw + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  _1l[_0[200]][_0[203]] = lh + _0[202][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  _1l[_0[200]][_0[264]] = _0[265][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  _1o[_0[48]](([c, im]) => c[_0[83]](im));
+  _1l[_0[46]](_0[252][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[48]](n => n[_0[19]]());
+  _1l[_0[194]][_0[195]] = lw + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  _1l[_0[194]][_0[197]] = lh + _0[196][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  _1l[_0[194]][_0[253]] = _0[254][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
   var _76 = function (s, h) {
     return s ^ h;
-  }(783230, 783230);
-  const xml = new XMLSerializer()[_0[266]](_1l);
-  _76 = (767686 ^ 767683) + (816551 ^ 816558);
+  }(813917, 813908);
+  const xml = new XMLSerializer()[_0[255]](_1l);
+  _76 = function () {
+    return 953598 ^ 953598;
+  }();
   var _77 = function (s, h) {
     return s + h;
-  }(630794 ^ 630797, 725738 ^ 725740);
+  }(425239 ^ 425239, 340375 ^ 340375);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${lw}" height="${lh}"><foreignObject x="0" y="0" width="${lw}" height="${lh}">${xml}</foreignObject></svg>`;
-  _77 = function () {
-    return 936296 ^ 936302;
-  }();
+  _77 = (107580 ^ 107578) + (575137 ^ 575140);
   var _78 = function (s, h) {
     return s + h;
-  }(944421 ^ 944416, 872022 ^ 872020);
+  }(303168 ^ 303174, 803410 ^ 803419);
   const img = new Image();
   _78 = function () {
-    return _0[267];
+    return 185919 ^ 185915;
   }();
-  img[_0[268]] = _0[269][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + encodeURIComponent(svg);
-  await img[_0[270]]();
-  var _79 = function (s, h) {
-    return s ^ h;
-  }(933976, 933982);
-  const _b1 = c => c && c !== _0[271][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && c !== _0[272][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  img[_0[256]] = _0[257][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + encodeURIComponent(svg);
+  await img[_0[258]]();
+  var _79 = _0[259];
+  const _b1 = c => c && c !== _0[260][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) && c !== _0[261][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
   _79 = function () {
-    return _0[273];
+    return 300012 ^ 300008;
   }();
-  const hb = win[_0[257]](doc[_0[96]])[_0[274]],
-    bb = win[_0[257]](doc[_0[158]])[_0[274]];
-  ctx[_0[275]](839841 ^ 839840, 435290 ^ 435290, 360855 ^ 360855, 830319 ^ 830318, 201070 ^ 201070, 173545 ^ 173545);
-  ctx[_0[276]] = _b1(hb) ? hb : _b1(bb) ? bb : _0[277][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-  ctx[_0[278]](983291 ^ 983291, 302309 ^ 302309, W, H);
-  ctx[_0[279]](img, 504825 ^ 504825, 255272 ^ 255272, W, H);
+  const hb = win[_0[246]](doc[_0[93]])[_0[262]],
+    bb = win[_0[246]](doc[_0[158]])[_0[262]];
+  ctx[_0[263]](606580 ^ 606581, 239337 ^ 239337, 162129 ^ 162129, 306757 ^ 306756, 714227 ^ 714227, 491737 ^ 491737);
+  ctx[_0[264]] = _b1(hb) ? hb : _b1(bb) ? bb : _0[265][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+  ctx[_0[266]](492354 ^ 492354, 416792 ^ 416792, W, H);
+  ctx[_0[267]](img, 338774 ^ 338774, 785255 ^ 785255, W, H);
 }
 async function pickConfig(W, H, fps, bpp) {
   var _80 = function (s, h) {
     return s + h;
-  }(836906 ^ 836908, 578284 ^ 578277);
-  const _b2 = [_0[280][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[281][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[282][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[283][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[284][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[285][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[286][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])];
+  }(465498 ^ 465499, 373428 ^ 373426);
+  const _b2 = [_0[268][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[269][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[270][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[271][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[272][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[273][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[274][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])];
   _80 = function () {
-    return _0[287];
+    return 454337 ^ 454337;
   }();
-  var _81 = _0[288];
-  const _b3 = Math[_0[193]](120e6, Math[_0[194]](W * H * fps * bpp));
-  _81 = (869503 ^ 869501) + (569251 ^ 569250);
+  var _81 = function (s, h) {
+    return s + h;
+  }(488149 ^ 488145, 741295 ^ 741295);
+  const _b3 = Math[_0[188]](120e6, Math[_0[189]](W * H * fps * bpp));
+  _81 = function () {
+    return _0[275];
+  }();
   for (const _b4 of _b2) {
     var _82 = function (s, h) {
-      return s ^ h;
-    }(871652, 871660);
+      return s + h;
+    }(890840 ^ 890846, 592751 ^ 592747);
     const cfg = {
       codec: _b4,
       width: W,
@@ -1067,17 +1063,13 @@ async function pickConfig(W, H, fps, bpp) {
       framerate: fps
     };
     _82 = function () {
-      return 301216 ^ 301222;
+      return 227354 ^ 227357;
     }();
     try {
-      var _83 = function (s, h) {
-        return s + h;
-      }(272565 ^ 272572, 266457 ^ 266456);
-      const r = await VideoEncoder[_0[289]](cfg);
-      _83 = function () {
-        return 772156 ^ 772153;
-      }();
-      if (r[_0[290]]) return cfg;
+      var _83 = _0[276];
+      const r = await VideoEncoder[_0[277]](cfg);
+      _83 = (721647 ^ 721642) + (475441 ^ 475440);
+      if (r[_0[278]]) return cfg;
     } catch (e) {}
   }
   return null;
@@ -1085,22 +1077,24 @@ async function pickConfig(W, H, fps, bpp) {
 function loadScript(src) {
   return new Promise((res, rej) => {
     var _84 = function (s, h) {
-      return s + h;
-    }(481331 ^ 481335, 570362 ^ 570360);
-    const s = document[_0[84]](_0[91][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    _84 = (938374 ^ 938371) + (830309 ^ 830306);
-    s[_0[268]] = src;
+      return s ^ h;
+    }(383160, 383161);
+    const s = document[_0[81]](_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    _84 = function () {
+      return _0[279];
+    }();
+    s[_0[256]] = src;
     s[_0[64]] = res;
-    s[_0[291]] = rej;
-    document[_0[93]][_0[159]](s);
+    s[_0[280]] = rej;
+    document[_0[90]][_0[159]](s);
   });
 }
 async function ensureMuxer() {
-  if (typeof Mp4Muxer !== _0[292][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) return !![];
-  for (const u of [_0[293][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[294][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])]) {
+  if (typeof Mp4Muxer !== _0[281][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) return !![];
+  for (const u of [_0[282][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[283][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])]) {
     try {
       await loadScript(u);
-      if (typeof Mp4Muxer !== _0[292][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) return !![];
+      if (typeof Mp4Muxer !== _0[281][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) return !![];
     } catch (e) {}
   }
   return ![];
@@ -1108,42 +1102,42 @@ async function ensureMuxer() {
 function sanitizeFileName(title, index) {
   var _85 = function (s, h) {
     return s + h;
-  }(459692 ^ 459689, 852367 ^ 852367);
+  }(548009 ^ 548015, 379002 ^ 379005);
   const _cx = (title || _0[4])[_0[5]](/[^a-zA-Z0-9_\-\u0980-\u09FF ]/g, _0[4])[_0[29]]()[_0[5]](/\s+/g, _0[1]);
-  _85 = (112844 ^ 112841) + (625401 ^ 625403);
+  _85 = function () {
+    return _0[284];
+  }();
   var _86 = function (s, h) {
     return s ^ h;
-  }(338059, 338063);
-  const _cy = String(Date[_0[210]]() % 1e5)[_0[295]](868672 ^ 868677, _0[296]);
+  }(496264, 496266);
+  const _cy = String(Date[_0[203]]() % 1e5)[_0[285]](102908 ^ 102905, _0[286]);
   _86 = function () {
-    return _0[297];
+    return 740515 ^ 740519;
   }();
-  return `${_cx || _0[298][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + index}_1080p_${_cy}.mp4`;
+  return `${_cx || _0[287][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + index}_1080p_${_cy}.mp4`;
 }
 async function renderSingleItem(item, index, totalToRun) {
   var _87 = function (s, h) {
     return s ^ h;
-  }(714286, 714279);
+  }(373992, 373984);
   let ex = null;
   _87 = function () {
-    return _0[299];
+    return 155903 ^ 155895;
   }();
   try {
-    var _88 = _0[300];
-    const fps = +$(_0[301][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]];
-    _88 = function () {
-      return _0[300];
-    }();
+    var _88 = _0[288];
+    const fps = +$(_0[289][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]];
+    _88 = (484911 ^ 484906) + (859713 ^ 859718);
     var _89 = function (s, h) {
-      return s + h;
-    }(698564 ^ 698562, 631730 ^ 631729);
-    const dur = Math[_0[302]](764076 ^ 764077, Math[_0[193]](989237 ^ 989193, +$(_0[223][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] || 149691 ^ 149681));
-    _89 = (504979 ^ 504986) + (407505 ^ 407505);
-    var _90 = function (s, h) {
-      return s + h;
-    }(765962 ^ 765960, 884749 ^ 884746);
-    const bpp = +$(_0[303])[_0[28]];
-    _90 = (900392 ^ 900384) + (366650 ^ 366651);
+      return s ^ h;
+    }(134890, 134892);
+    const dur = Math[_0[290]](190048 ^ 190049, Math[_0[188]](683676 ^ 683680, +$(_0[216][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]] || 457189 ^ 457199));
+    _89 = function () {
+      return 911236 ^ 911237;
+    }();
+    var _90 = _0[291];
+    const bpp = +$(_0[292])[_0[28]];
+    _90 = (463834 ^ 463836) + (857213 ^ 857212);
     let {
       W,
       H,
@@ -1153,13 +1147,13 @@ async function renderSingleItem(item, index, totalToRun) {
     let cfg = await pickConfig(W, H, fps, bpp),
       _k3 = _0[4];
     if (!cfg) {
-      for (const k of [(749984 ^ 749986) / (200855 ^ 200852), (868658 ^ 868659) / (890398 ^ 890396)]) {
+      for (const k of [(957819 ^ 957817) / (678233 ^ 678234), (106100 ^ 106101) / (614179 ^ 614177)]) {
         const w2 = function (s, h) {
             return s * h;
-          }(Math[_0[194]](W * k / (383451 ^ 383449)), 384335 ^ 384333),
+          }(Math[_0[189]](W * k / (565989 ^ 565991)), 402678 ^ 402676),
           h2 = function (s, h) {
             return s * h;
-          }(Math[_0[194]](H * k / (230002 ^ 230000)), 480841 ^ 480843);
+          }(Math[_0[189]](H * k / (626190 ^ 626188)), 386777 ^ 386779);
         cfg = await pickConfig(w2, h2, fps, bpp);
         if (cfg) {
           W = w2;
@@ -1169,187 +1163,195 @@ async function renderSingleItem(item, index, totalToRun) {
         }
       }
     }
-    if (!cfg) throw new Error(_0[304][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    setStatus(`[${index}/${totalToRun}] "${item[_0[123]]}" রিসোর্স প্রস্তুত হচ্ছে...`);
+    if (!cfg) throw new Error(_0[293][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    setStatus(`[${index}/${totalToRun}] "${item[_0[119]]}" রিসোর্স প্রস্তুত হচ্ছে...`);
     const {
       html
-    } = await prepareHtml(item[_0[120]]);
-    $(_0[146][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = `Rendering: ${item[_0[123]]}`;
-    pv[_0[209]] = html;
-    ex = document[_0[84]](_0[305][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    ex[_0[90]](_0[306][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[307][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    ex[_0[200]][_0[308]] = `position:fixed;left:0;top:0;width:${lw}px;height:${lh}px;border:0;opacity:0.01;pointer-events:none;z-index:-1`;
+    } = await prepareHtml(item[_0[116]]);
+    $(_0[147][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = `Rendering: ${item[_0[119]]}`;
+    pv[_0[202]] = html;
+    ex = document[_0[81]](_0[294][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    ex[_0[87]](_0[295][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), _0[296][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    ex[_0[194]][_0[297]] = `position:fixed;left:0;top:0;width:${lw}px;height:${lh}px;border:0;opacity:0.01;pointer-events:none;z-index:-1`;
     document[_0[158]][_0[159]](ex);
     await new Promise(r => {
       ex[_0[64]] = r;
-      ex[_0[209]] = html;
+      ex[_0[202]] = html;
     });
-    const win = ex[_0[220]],
-      doc = ex[_0[309]];
+    const win = ex[_0[213]],
+      doc = ex[_0[298]];
     try {
-      await doc[_0[310]][_0[311]];
+      await doc[_0[299]][_0[300]];
     } catch (e) {}
-    await new Promise(r => setTimeout(r, 255308 ^ 254994));
-    win[_0[221]](263962 ^ 263962);
-    await new Promise(r => setTimeout(r, 323653 ^ 323795));
+    await new Promise(r => setTimeout(r, 639594 ^ 639796));
+    win[_0[214]](863894 ^ 863894);
+    await new Promise(r => setTimeout(r, 661393 ^ 661255));
     var _91 = function (s, h) {
-      return s + h;
-    }(551867 ^ 551868, 501347 ^ 501347);
-    const cv = document[_0[84]](_0[312][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+      return s ^ h;
+    }(258373, 258381);
+    const cv = document[_0[81]](_0[301][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     _91 = function () {
-      return 216590 ^ 216590;
+      return _0[302];
     }();
-    cv[_0[201]] = W;
-    cv[_0[203]] = H;
-    var _92 = function (s, h) {
-      return s + h;
-    }(653524 ^ 653522, 635161 ^ 635167);
-    const ctx = cv[_0[313]](_0[314][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-    _92 = (655969 ^ 655974) + (365496 ^ 365499);
+    cv[_0[195]] = W;
+    cv[_0[197]] = H;
+    var _92 = _0[303];
+    const ctx = cv[_0[304]](_0[305][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    _92 = (855397 ^ 855392) + (237243 ^ 237245);
     var _93 = function (s, h) {
-      return s + h;
-    }(421946 ^ 421945, 622378 ^ 622383);
-    const _pg = new Mp4Muxer[_0[315]]({
-      target: new Mp4Muxer[_0[316]](),
+      return s ^ h;
+    }(947717, 947724);
+    const _pg = new Mp4Muxer[_0[306]]({
+      target: new Mp4Muxer[_0[307]](),
       video: {
-        codec: _0[317][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
+        codec: _0[308][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
         width: W,
         height: H,
         frameRate: fps
       },
-      fastStart: _0[318][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
+      fastStart: _0[309][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
     });
-    _93 = (941103 ^ 941103) + (442042 ^ 442035);
-    var _94 = _0[319];
-    let _ph = null;
-    _94 = function () {
-      return 451912 ^ 451912;
+    _93 = function () {
+      return _0[310];
     }();
-    var _95 = function (s, h) {
+    var _94 = function (s, h) {
       return s + h;
-    }(530268 ^ 530269, 930383 ^ 930379);
+    }(681147 ^ 681139, 237012 ^ 237013);
+    let _ph = null;
+    _94 = (325317 ^ 325312) + (972600 ^ 972605);
+    var _95 = _0[311];
     const enc = new VideoEncoder({
-      output: (ch, meta) => _pg[_0[320]](ch, meta),
+      output: (ch, meta) => _pg[_0[312]](ch, meta),
       error: e => {
         _ph = e;
       }
     });
     _95 = function () {
-      return 981976 ^ 981983;
+      return _0[311];
     }();
-    enc[_0[321]](cfg);
+    enc[_0[313]](cfg);
     const N = function (s, h) {
         return s * h;
       }(dur, fps),
-      _ra = performance[_0[210]]();
+      _ra = performance[_0[203]]();
     for (let i = function (s, h) {
       return s ^ h;
-    }(483748, 483748); i < N; i++) {
-      if (cancelRequested) throw new Error(_0[322][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    }(577934, 577934); i < N; i++) {
+      if (cancelRequested) throw new Error(_0[314][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
       if (_ph) throw _ph;
-      var _96 = function (s, h) {
-        return s + h;
-      }(748423 ^ 748418, 198257 ^ 198265);
+      var _96 = _0[315];
       const tMs = function (s, h) {
         return s / h;
-      }(i * (952442 ^ 953234), fps);
-      _96 = (177057 ^ 177056) + (264112 ^ 264115);
-      win[_0[221]](tMs);
+      }(i * (821111 ^ 820383), fps);
+      _96 = function () {
+        return 382561 ^ 382562;
+      }();
+      win[_0[214]](tMs);
       try {
-        pv[_0[220]][_0[221]](tMs);
+        pv[_0[213]][_0[214]](tMs);
       } catch (e) {}
       await capture(doc, win, ctx, W, H, lw, lh);
-      var _97 = _0[323];
+      var _97 = function (s, h) {
+        return s + h;
+      }(620732 ^ 620728, 629141 ^ 629140);
       const fr = new VideoFrame(cv, {
-        timestamp: Math[_0[194]](i * 1e6 / fps),
-        duration: Math[_0[194]](1e6 / fps)
+        timestamp: Math[_0[189]](i * 1e6 / fps),
+        duration: Math[_0[189]](1e6 / fps)
       });
       _97 = function () {
-        return 751702 ^ 751700;
+        return 391492 ^ 391494;
       }();
-      enc[_0[324]](fr, {
-        keyFrame: i % fps === (321307 ^ 321307)
+      enc[_0[316]](fr, {
+        keyFrame: i % fps === (559734 ^ 559734)
       });
-      fr[_0[325]]();
-      while (enc[_0[326]] > (529343 ^ 529339)) await new Promise(r => setTimeout(r, 675964 ^ 675961));
-      if (i % (770876 ^ 770878) === (946693 ^ 946693) || i === N - (470265 ^ 470264)) {
-        var _98 = _0[327];
-        const pct = ((i + (250456 ^ 250457)) / N * (933159 ^ 933187))[_0[224]](278870 ^ 278871);
+      fr[_0[317]]();
+      while (enc[_0[318]] > (978930 ^ 978934)) await new Promise(r => setTimeout(r, 896822 ^ 896819));
+      if (i % (245714 ^ 245712) === (765716 ^ 765716) || i === N - (583241 ^ 583240)) {
+        var _98 = function (s, h) {
+          return s ^ h;
+        }(611734, 611733);
+        const pct = ((i + (375188 ^ 375189)) / N * (270378 ^ 270414))[_0[217]](454605 ^ 454604);
         _98 = function () {
-          return 314417 ^ 314422;
+          return 816172 ^ 816169;
         }();
-        $(_0[328][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[200]][_0[201]] = pct + _0[329];
-        $(_0[330][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = pct + _0[329];
-        $(_0[222][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = (tMs / (493567 ^ 492567))[_0[224]](413787 ^ 413786) + _0[225];
-        var _99 = function (s, h) {
-          return s + h;
-        }(373341 ^ 373342, 198366 ^ 198363);
+        $(_0[319][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[194]][_0[195]] = pct + _0[320];
+        $(_0[321][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = pct + _0[320];
+        $(_0[215][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = (tMs / (995088 ^ 994552))[_0[217]](858168 ^ 858169) + _0[218];
+        var _99 = _0[322];
         const el = function (s, h) {
           return s / h;
-        }(performance[_0[210]]() - _ra, 654937 ^ 654769);
-        _99 = (975080 ^ 975086) + (132101 ^ 132102);
-        var _100 = _0[331];
-        const eta = Math[_0[302]](682690 ^ 682690, el / (i + (654548 ^ 654549)) * (N - i - (188423 ^ 188422)));
-        _100 = (763666 ^ 763670) + (665354 ^ 665358);
-        setStatus(`${_k3}ভিডিও [${index}/${totalToRun}]: "${item[_0[123]]}"\nফ্রেম ${i + (578487 ^ 578486)}/${N} • ${W}×${H} (${fps}fps) • এই ভিডিওর বাকি ≈ ${Math[_0[332]](eta)} সেকেন্ড`);
-        await new Promise(r => setTimeout(r, 192569 ^ 192569));
+        }(performance[_0[203]]() - _ra, 818354 ^ 819034);
+        _99 = function () {
+          return _0[322];
+        }();
+        var _100 = function (s, h) {
+          return s ^ h;
+        }(187775, 187772);
+        const eta = Math[_0[290]](551936 ^ 551936, el / (i + (496685 ^ 496684)) * (N - i - (431840 ^ 431841)));
+        _100 = function () {
+          return _0[323];
+        }();
+        setStatus(`${_k3}ভিডিও [${index}/${totalToRun}]: "${item[_0[119]]}"\nফ্রেম ${i + (987957 ^ 987956)}/${N} • ${W}×${H} (${fps}fps) • এই ভিডিওর বাকি ≈ ${Math[_0[324]](eta)} সেকেন্ড`);
+        await new Promise(r => setTimeout(r, 168816 ^ 168816));
       }
     }
-    await enc[_0[333]]();
-    enc[_0[325]]();
-    _pg[_0[334]]();
-    var _101 = _0[335];
-    const _wn = new Blob([_pg[_0[178]][_0[336]]], {
-      type: _0[337][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
+    await enc[_0[325]]();
+    enc[_0[317]]();
+    _pg[_0[326]]();
+    var _101 = function (s, h) {
+      return s ^ h;
+    }(883290, 883283);
+    const _wn = new Blob([_pg[_0[176]][_0[327]]], {
+      type: _0[328][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
     });
-    _101 = (121515 ^ 121516) + (434330 ^ 434322);
+    _101 = (554245 ^ 554247) + (488017 ^ 488025);
     if (item[_0[138]]) URL[_0[150]](item[_0[138]]);
-    item[_0[62]] = _wn;
-    item[_0[138]] = URL[_0[338]](_wn);
-    item[_0[154]] = sanitizeFileName(item[_0[123]], index);
-    item[_0[133]] = (_wn[_0[339]] / 1048576)[_0[224]](629724 ^ 629725);
-    item[_0[61]] = _0[127][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+    item[_0[63]] = _wn;
+    item[_0[138]] = URL[_0[329]](_wn);
+    item[_0[154]] = sanitizeFileName(item[_0[119]], index);
+    item[_0[133]] = (_wn[_0[330]] / 1048576)[_0[217]](653143 ^ 653142);
+    item[_0[61]] = _0[123][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
     item[_0[136]] = function () {
       return _0[4];
     }();
-    if ($(_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]]) {
+    if ($(_0[331][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[332]]) {
       triggerDownload(item[_0[138]], item[_0[154]]);
     }
   } finally {
-    if (ex) ex[_0[20]]();
+    if (ex) ex[_0[19]]();
   }
 }
-$(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = async () => {
+$(_0[333][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = async () => {
   if (busy) return;
-  if (queue[_0[128]] === (782729 ^ 782729) && $(_0[89][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]()) {
+  if (queue[_0[124]] === (956343 ^ 956343) && $(_0[85][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[28]][_0[29]]()) {
     $(_0[166][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[160]]();
   }
   var _102 = function (s, h) {
-    return s + h;
-  }(105356 ^ 105349, 489166 ^ 489163);
-  let _wo = queue[_0[126]](q => q[_0[61]] === _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) || q[_0[61]] === _0[135][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    return s ^ h;
+  }(152349, 152347);
+  let _wo = queue[_0[122]](q => q[_0[61]] === _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) || q[_0[61]] === _0[135][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   _102 = function () {
-    return 240635 ^ 240626;
+    return _0[334];
   }();
-  if (_wo[_0[128]] === (599505 ^ 599505) && queue[_0[128]] > (505964 ^ 505964)) {
+  if (_wo[_0[124]] === (678614 ^ 678614) && queue[_0[124]] > (896366 ^ 896366)) {
     queue[_0[48]](q => {
-      q[_0[61]] = _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+      q[_0[61]] = _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
       q[_0[136]] = function () {
         return _0[4];
       }();
     });
     _wo = [...queue];
   }
-  if (_wo[_0[128]] === (527433 ^ 527433)) {
-    toast(_0[343][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  if (_wo[_0[124]] === (585894 ^ 585894)) {
+    toast(_0[335][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     return;
   }
-  if (!(_0[344][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) in window)) {
-    setStatus(_0[345][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  if (!(_0[336][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) in window)) {
+    setStatus(_0[337][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     return;
   }
   if (!(await ensureMuxer())) {
-    setStatus(_0[346][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    setStatus(_0[338][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
     return;
   }
   busy = function () {
@@ -1358,145 +1360,147 @@ $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = async () => {
   cancelRequested = function () {
     return ![];
   }();
-  $(_0[347][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[19]][_0[22]](_0[348][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[349]] = function () {
+  $(_0[339][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]][_0[21]](_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  $(_0[333][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
     return !![];
   }();
-  $(_0[350][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[349]] = function () {
+  $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
     return ![];
   }();
   renderQueue();
-  var _103 = _0[351];
+  var _103 = function (s, h) {
+    return s + h;
+  }(578268 ^ 578265, 225846 ^ 225855);
   let _wp = null;
-  _103 = (720816 ^ 720821) + (601714 ^ 601718);
+  _103 = function () {
+    return _0[343];
+  }();
   try {
-    _wp = await navigator[_0[352]][_0[353]](_0[354][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    _wp = await navigator[_0[344]][_0[345]](_0[346][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   } catch (e) {}
   var _104 = function (s, h) {
     return s + h;
-  }(685743 ^ 685740, 902597 ^ 902595);
-  const _wq = _wo[_0[128]];
+  }(776323 ^ 776331, 554541 ^ 554537);
+  const _wq = _wo[_0[124]];
   _104 = function () {
-    return _0[355];
+    return _0[347];
   }();
   var _105 = function (s, h) {
-    return s ^ h;
-  }(676139, 676136);
+    return s + h;
+  }(235016 ^ 235020, 664870 ^ 664866);
   let _wr = function (s, h) {
     return s ^ h;
-  }(872393, 872393);
+  }(320298, 320298);
   _105 = function () {
-    return 505446 ^ 505455;
+    return _0[348];
   }();
   for (let i = function (s, h) {
     return s ^ h;
-  }(991667, 991667); i < _wo[_0[128]]; i++) {
+  }(339175, 339175); i < _wo[_0[124]]; i++) {
     if (cancelRequested) break;
     var _106 = function (s, h) {
       return s ^ h;
-    }(483769, 483770);
+    }(626313, 626304);
     const _ws = _wo[i];
-    _106 = function () {
-      return 412469 ^ 412465;
-    }();
+    _106 = (125913 ^ 125918) + (864359 ^ 864355);
     _ws[_0[61]] = _0[131][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
     renderQueue();
-    var _107 = _0[356];
-    const _wt = $(_0[357][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + _ws[_0[139]]);
-    _107 = function () {
-      return 965627 ^ 965629;
-    }();
-    if (_wt) _wt[_0[358]]({
-      behavior: _0[359][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
-      block: _0[360][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
+    var _107 = _0[349];
+    const _wt = $(_0[350][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]) + _ws[_0[139]]);
+    _107 = (845345 ^ 845352) + (135681 ^ 135689);
+    if (_wt) _wt[_0[351]]({
+      behavior: _0[352][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]),
+      block: _0[353][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])
     });
-    $(_0[328][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[200]][_0[201]] = _0[361][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-    $(_0[330][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = _0[361][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-    $(_0[362][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = `${i} / ${_wq}`;
-    $(_0[363][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[200]][_0[201]] = (i / _wq * (209445 ^ 209473))[_0[224]](595864 ^ 595865) + _0[329];
+    $(_0[319][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[194]][_0[195]] = _0[354][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+    $(_0[321][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = _0[354][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+    $(_0[355][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = `${i} / ${_wq}`;
+    $(_0[356][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[194]][_0[195]] = (i / _wq * (592727 ^ 592691))[_0[217]](895073 ^ 895072) + _0[320];
     try {
-      await renderSingleItem(_ws, i + (437554 ^ 437555), _wq);
+      await renderSingleItem(_ws, i + (618907 ^ 618906), _wq);
       _wr++;
     } catch (err) {
       if (cancelRequested) {
-        _ws[_0[61]] = _0[124][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-        _ws[_0[136]] = _0[364][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+        _ws[_0[61]] = _0[120][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
+        _ws[_0[136]] = _0[357][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
       } else {
         _ws[_0[61]] = _0[135][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]);
-        _ws[_0[136]] = err[_0[365]] || String(err);
+        _ws[_0[136]] = err[_0[358]] || String(err);
       }
     }
     renderQueue();
     renderGallery();
-    var _108 = _0[366];
+    var _108 = _0[359];
     const _wu = function (s, h) {
       return s + h;
-    }(i, 476204 ^ 476205);
-    _108 = (637111 ^ 637108) + (279792 ^ 279794);
-    $(_0[362][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]] = `${_wu} / ${_wq}`;
-    $(_0[363][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[200]][_0[201]] = (_wu / _wq * (468061 ^ 468025))[_0[224]](117071 ^ 117070) + _0[329];
-    if (i < _wo[_0[128]] - (314219 ^ 314218) && !cancelRequested) {
-      await new Promise(r => setTimeout(r, 786926 ^ 787282));
+    }(i, 136374 ^ 136375);
+    _108 = function () {
+      return _0[359];
+    }();
+    $(_0[355][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[17]] = `${_wu} / ${_wq}`;
+    $(_0[356][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[194]][_0[195]] = (_wu / _wq * (956065 ^ 956101))[_0[217]](278561 ^ 278560) + _0[320];
+    if (i < _wo[_0[124]] - (174671 ^ 174670) && !cancelRequested) {
+      await new Promise(r => setTimeout(r, 330370 ^ 329790));
     }
   }
   if (_wp) {
     try {
-      _wp[_0[367]]();
+      _wp[_0[360]]();
     } catch (e) {}
   }
   busy = function () {
     return ![];
   }();
-  $(_0[347][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[19]][_0[20]](_0[348][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[349]] = function () {
+  $(_0[339][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[18]][_0[19]](_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  $(_0[333][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
     return ![];
   }();
-  $(_0[350][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[349]] = function () {
+  $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
     return !![];
   }();
   renderQueue();
   if (cancelRequested) {
     setStatus(`অটোমেশন থামানো হয়েছে। ${_wr}টি ভিডিও সম্পন্ন হয়েছে।`);
-    toast(_0[368][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+    toast(_0[361][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
   } else {
     setStatus(`অটোমেশন সম্পন্ন! মোট ${_wr}/${_wq}টি HD ভিডিও সফলভাবে জেনারেট হয়েছে।`);
     toast(`সবগুলো (${_wr}টি) ভিডিও এক্সপোর্ট সম্পন্ন!`);
   }
-  t0 = performance[_0[210]]();
+  t0 = performance[_0[203]]();
 };
-$(_0[350][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
+$(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[167]] = () => {
   if (!busy) return;
   cancelRequested = function () {
     return !![];
   }();
-  $(_0[350][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[349]] = function () {
+  $(_0[342][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
     return !![];
   }();
-  setStatus(_0[369][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
+  setStatus(_0[362][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
 };
 try {
-  $(_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = localStorage[_0[370]](_0[371][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) !== _0[296];
+  $(_0[331][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[332]] = localStorage[_0[363]](_0[364][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4])) !== _0[286];
 } catch (e) {
-  $(_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] = function () {
+  $(_0[331][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[332]] = function () {
     return !![];
   }();
 }
-$(_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[176]] = () => {
+$(_0[331][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[175]] = () => {
   try {
-    localStorage[_0[372]](_0[371][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), $(_0[340][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[341]] ? _0[373] : _0[296]);
+    localStorage[_0[365]](_0[364][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]), $(_0[331][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]))[_0[332]] ? _0[366] : _0[286]);
   } catch (e) {}
 };
 (function boot() {
-  document[_0[123]] = S[_0[31]][_0[374]];
+  document[_0[119]] = S[_0[30]][_0[367]];
   addItemsToQueue([{
-    title: SAMPLES[771782 ^ 771782][_0[165]],
-    code: SAMPLES[991577 ^ 991577][_0[120]]
+    title: SAMPLES[234811 ^ 234811][_0[165]],
+    code: SAMPLES[859094 ^ 859094][_0[116]]
   }, {
-    title: SAMPLES[384402 ^ 384403][_0[165]],
-    code: SAMPLES[710188 ^ 710189][_0[120]]
+    title: SAMPLES[111274 ^ 111275][_0[165]],
+    code: SAMPLES[690190 ^ 690191][_0[116]]
   }]);
   showTab(_0[53][_0[7]](_0[4])[_0[8]]()[_0[9]](_0[4]));
-  loadPreview(SAMPLES[441373 ^ 441373][_0[120]]);
+  loadPreview(SAMPLES[120142 ^ 120142][_0[116]]);
 })();
 </script>
 </body>
