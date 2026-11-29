@@ -1,6 +1,6 @@
 {
-  "name": "Moneybag Tracker",
-  "short_name": "Moneybag",
+  "name": "ANTFINO",
+  "short_name": "ANTFINO",
   "description": "Offline premium finance tracker by ANTAR",
   "start_url": "./index.html",
   "display": "standalone",
