@@ -31,6 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="submenu">
           <a href="https://antargfx.github.io/stockmeta">StockMeta</a>
           <a href="https://antargfx.github.io/events.html">Events</a>
+          <a href="https://antargfx.github.io/imggen">ImgGen</a>
           <a href="https://antargfx.github.io/software.html">Software</a>
           <a href="https://antargfx.github.io/qr-scanner">Online QR Scanner</a>
         </div>
