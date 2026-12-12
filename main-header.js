@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     `
 <header id="header">
   <div class="container header-content" style="font-family:'Inter', system-ui, sans-serif ! important;">
-    <a href="/" class="logo">
+    <a href="https://antargfx.github.io/" class="logo">
       <span class="logo-text">Antar</span><span class="logo-accent">GFX</span>
     </a>
 
@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </svg>
     </button>
   </div>
-</header>
+</header><div style="height:100px"></div>
 `
   );
 
