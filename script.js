@@ -307,65 +307,155 @@ function showToast() {
 
 // ===== Current Year =====
 function setCurrentYear() {
-    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    const yearEl = document.getElementById('currentYear');
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+    }
 }
 
-// ===== Intersection Observer for Animations =====
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
+// ===== Bidirectional Scroll Animations (Forward & Reverse Scroll) =====
+function initReplayableScrollAnimations() {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.animationPlayState = 'running';
-        }
-    });
-}, observerOptions);
+    // 1. General section & card reveal animations (.animate-fadeInUp, .animate-slideInLeft, .animate-slideInRight, .animate-scaleIn)
+    const animatedEls = document.querySelectorAll(
+        '.animate-fadeInUp, .animate-slideInLeft, .animate-slideInRight, .animate-scaleIn'
+    );
 
-// Observe all animated elements
-document.querySelectorAll('.animate-fadeInUp, .animate-slideInLeft, .animate-scaleIn').forEach(el => {
-    el.style.animationPlayState = 'paused';
-    observer.observe(el);
-});
-
-// Re-trigger animations when elements come into view
-document.querySelectorAll('.skill-progress').forEach(bar => {
-    bar.style.width = '0';
-    const targetWidth = bar.style.cssText.match(/width:\s*(\d+%)/)?.[1] || bar.getAttribute('style').match(/width:\s*(\d+%)/)?.[1];
-    
-    const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                setTimeout(() => {
-                    bar.style.width = targetWidth;
-                }, 300);
-                skillObserver.unobserve(entry.target);
-            }
+    if (!prefersReducedMotion && animatedEls.length > 0) {
+        animatedEls.forEach((el) => {
+            el.classList.add('scroll-anim-hidden');
         });
-    }, { threshold: 0.5 });
-    
-    skillObserver.observe(bar.parentElement);
-});
 
-// ===== Skill Bars =====
-const skillBars = document.querySelectorAll('.skill-progress');
+        const revealObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    const el = entry.target;
+                    if (entry.isIntersecting) {
+                        el.classList.remove('scroll-anim-hidden');
+                        el.style.animation = 'none';
+                        void el.offsetWidth;
+                        el.style.animation = '';
+                    } else {
+                        el.classList.add('scroll-anim-hidden');
+                    }
+                });
+            },
+            { threshold: 0.06, rootMargin: '0px 0px -15px 0px' }
+        );
 
-skillBars.forEach(bar => {
-    bar.style.width = '0%';
-});
+        animatedEls.forEach((el) => revealObserver.observe(el));
+    }
 
-const skillObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const bar = entry.target;
-            const percent = bar.getAttribute('data-percent');
-            bar.style.width = percent + '%';
-        }
+    // 2. Skill Progress Bars (replay on every scroll in & out)
+    const skillBars = document.querySelectorAll('.skill-progress');
+    if (skillBars.length > 0) {
+        skillBars.forEach((bar) => {
+            bar.style.width = '0%';
+        });
+
+        const skillObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    const bar = entry.target;
+                    const percent = bar.getAttribute('data-percent') || '0';
+                    if (entry.isIntersecting) {
+                        bar.style.transition = 'none';
+                        bar.style.width = '0%';
+                        void bar.offsetWidth;
+                        bar.style.transition = 'width 0.9s cubic-bezier(0.22, 1, 0.36, 1)';
+                        requestAnimationFrame(() => {
+                            bar.style.width = percent + '%';
+                        });
+                    } else {
+                        bar.style.transition = 'none';
+                        bar.style.width = '0%';
+                    }
+                });
+            },
+            { threshold: 0.25 }
+        );
+
+        skillBars.forEach((bar) => skillObserver.observe(bar));
+    }
+
+    // 3. Hero Top Texts Motion Wave (replay on initial view and every reverse scroll back to top)
+    const heroText = document.querySelector('.hero-text');
+    if (heroText && !prefersReducedMotion) {
+        let heroTextActive = false;
+
+        const replayHeroWave = () => {
+            heroText.classList.add('wave-reset');
+            void heroText.offsetWidth;
+            heroText.classList.remove('wave-reset');
+            heroTextActive = true;
+        };
+
+        const heroTextObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        if (!heroTextActive) {
+                            replayHeroWave();
+                        }
+                    } else {
+                        heroText.classList.add('wave-reset');
+                        heroTextActive = false;
+                    }
+                });
+            },
+            { threshold: 0.15 }
+        );
+
+        heroTextObserver.observe(heroText);
+    }
+
+    // 4. Hero Motion SVG: Sky Drop + Impact Shake on every scroll (forward & reverse)
+    const heroSvg = document.getElementById('heroDeskSvg');
+    if (heroSvg && !prefersReducedMotion) {
+        let hasDropped = false;
+
+        const triggerDrop = () => {
+            heroSvg.classList.remove('is-dropping');
+            void heroSvg.getBoundingClientRect();
+            heroSvg.classList.add('is-dropping');
+            hasDropped = true;
+        };
+
+        const heroVisual = heroSvg.closest('.hero-visual') || heroSvg;
+        const svgObserver = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        if (!hasDropped) {
+                            triggerDrop();
+                        }
+                    } else {
+                        heroSvg.classList.remove('is-dropping');
+                        hasDropped = false;
+                    }
+                });
+            },
+            { threshold: 0.12 }
+        );
+
+        svgObserver.observe(heroVisual);
+    }
+
+    // 5. Interactive Glass Spotlight for Follow Buttons (Behance, Facebook, Whatsapp)
+    document.querySelectorAll('.follow-btn').forEach((btn) => {
+        btn.addEventListener('pointermove', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const x = ((e.clientX - rect.left) / rect.width) * 100;
+            const y = ((e.clientY - rect.top) / rect.height) * 100;
+            btn.style.setProperty('--mx', x.toFixed(1) + '%');
+            btn.style.setProperty('--my', y.toFixed(1) + '%');
+        });
+        btn.addEventListener('pointerleave', () => {
+            btn.style.removeProperty('--mx');
+            btn.style.removeProperty('--my');
+        });
     });
-}, { threshold: 0.3 });
+}
 
-skillBars.forEach(bar => {
-    skillObserver.observe(bar);
-});
+document.addEventListener('DOMContentLoaded', initReplayableScrollAnimations);
