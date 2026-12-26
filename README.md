@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5500,50:FF7033,100:FFA06B&height=210&section=header&text=AntarGFX%20Portfolio&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Creative%20Graphic%20Designer%20%E2%80%A2%20Design%20Trainer%20%E2%80%A2%20Microstock%20Creator&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="AntarGFX Portfolio Banner" />
 
-Transforming ideas into stunning visuals — Pixels with purpose.
+Transforming ideas into stunning visuals - Pixels with purpose.
 
 <p>
 <a href="https://antargfx.github.io/">
@@ -28,39 +28,21 @@ Transforming ideas into stunning visuals — Pixels with purpose.
 
 🎨 About
 
-Official GitHub Pages repository for antargfx.github.io — the personal portfolio and creator-tools hub of Antar Saha (AntarGFX), specializing in brand identity, social media design, graphic design training, and commercial microstock assets.
+Official GitHub Pages repository for antargfx.github.io - the personal portfolio and creator-tools hub of Antar Saha (AntarGFX), specializing in brand identity, social media design, graphic design training, and commercial microstock assets.
 
 🌐 What's Inside
-
-Section
-
-Overview
-
-Link
-
-🏠 Portfolio Home
-
-Animated landing page, featured projects, skills & contact
-
-Visit
 
 📅 Stock Events Calendar
 
 245+ microstock events with Photo/Vector ideas & prompt generator
 
-Open
-
 💾 Software Resources
 
 Curated creative software & workflow utilities for designers
 
-Browse
-
 🧰 Creator Tools
 
 Built-in utilities: StockMeta · ImgGen · VidGen · QR Scanner
-
-Explore
 
 🛠️ Stack & Craft
 
