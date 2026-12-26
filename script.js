@@ -1,4 +1,3 @@
-// ===== Projects Data =====
 const projects = [
     {
         title: 'Premium Sneaker Social Media Ad Design',
@@ -82,7 +81,6 @@ const projects = [
     },
 ];
 
-// ===== DOM Elements =====
 const slideshowTrack = document.getElementById('slideshowTrack');
 const slideshowIndicators = document.getElementById('slideshowIndicators');
 const prevBtn = document.getElementById('prevBtn');
@@ -90,20 +88,17 @@ const nextBtn = document.getElementById('nextBtn');
 const contactForm = document.getElementById('contactForm');
 const toast = document.getElementById('toast');
 
-// ===== State =====
 let currentSlide = 0;
 let itemsPerSlide = 3;
 let isAnimating = false;
 let autoSlideInterval;
 
-// ===== Initialize =====
 document.addEventListener('DOMContentLoaded', () => {
     initSlideshow();
     initContactForm();
     setCurrentYear();
 });
 
-// ===== Slideshow =====
 function initSlideshow() {
     updateItemsPerSlide();
     renderProjects();
@@ -131,7 +126,6 @@ function initSlideshow() {
     });
 }
 
-// ===== Touch Swipe Support =====
 let touchStartX = 0;
 let touchEndX = 0;
 const slideshowContainer = document.getElementById('slideshowContainer');
@@ -152,13 +146,13 @@ function initTouchSwipe() {
 function handleSwipe() {
     const swipeThreshold = 50;
     const diff = touchStartX - touchEndX;
-    
+
     if (Math.abs(diff) > swipeThreshold) {
         if (diff > 0 && !isAnimating) {
-            // Swipe left - next slide
+
             nextSlide();
         } else if (diff < 0 && !isAnimating) {
-            // Swipe right - previous slide
+
             prevSlide();
         }
     }
@@ -186,7 +180,7 @@ function renderProjects() {
                     <img src="${project.image}" alt="${project.title}" class="project-image" loading="lazy">
                     <div class="project-overlay">
                         <span>
-                            View Project 
+                            View Project
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
                                 <polyline points="15 3 21 3 21 9"/>
@@ -224,7 +218,6 @@ function updateSlidePosition() {
     const offset = currentSlide * itemsPerSlide * slideWidth;
     slideshowTrack.style.transform = `translateX(-${offset}%)`;
 
-    // Update indicators
     slideshowIndicators.querySelectorAll('.indicator').forEach((indicator, index) => {
         indicator.classList.toggle('active', index === currentSlide);
     });
@@ -263,35 +256,32 @@ function resetAutoSlide() {
     startAutoSlide();
 }
 
-// ===== Contact Form =====
 function initContactForm() {
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        
+
         const name = document.getElementById('name').value;
         const email = document.getElementById('email').value;
         const subject = document.getElementById('subject').value;
         const message = document.getElementById('message').value;
-        
+
         const recipientEmail = 'antar.gfx@gmail.com';
         const emailSubject = encodeURIComponent(subject);
         const emailBody = encodeURIComponent(
             `Hi Antar,\n\n${message}\n\n---\nFrom: ${name}\nEmail: ${email}`
         );
-        
-        // Check if mobile device (Android/iOS)
+
         const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        
+
         if (isMobile) {
-            // Open default mail app (Gmail app on Android)
+
             window.location.href = `mailto:${recipientEmail}?subject=${emailSubject}&body=${emailBody}`;
         } else {
-            // Open Gmail in browser for desktop
+
             const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${recipientEmail}&su=${emailSubject}&body=${emailBody}`;
             window.open(gmailUrl, '_blank');
         }
-        
-        // Reset form after short delay
+
         setTimeout(() => {
             contactForm.reset();
         }, 500);
@@ -305,7 +295,6 @@ function showToast() {
     }, 4000);
 }
 
-// ===== Current Year =====
 function setCurrentYear() {
     const yearEl = document.getElementById('currentYear');
     if (yearEl) {
@@ -313,11 +302,9 @@ function setCurrentYear() {
     }
 }
 
-// ===== Bidirectional Scroll Animations (Forward & Reverse Scroll) =====
 function initReplayableScrollAnimations() {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // 1. General section & card reveal animations (.animate-fadeInUp, .animate-slideInLeft, .animate-slideInRight, .animate-scaleIn)
     const animatedEls = document.querySelectorAll(
         '.animate-fadeInUp, .animate-slideInLeft, .animate-slideInRight, .animate-scaleIn'
     );
@@ -347,7 +334,6 @@ function initReplayableScrollAnimations() {
         animatedEls.forEach((el) => revealObserver.observe(el));
     }
 
-    // 2. Skill Progress Bars (replay on every scroll in & out)
     const skillBars = document.querySelectorAll('.skill-progress');
     if (skillBars.length > 0) {
         skillBars.forEach((bar) => {
@@ -379,7 +365,6 @@ function initReplayableScrollAnimations() {
         skillBars.forEach((bar) => skillObserver.observe(bar));
     }
 
-    // 3. Hero Top Texts Motion Wave (replay on initial view and every reverse scroll back to top)
     const heroText = document.querySelector('.hero-text');
     if (heroText && !prefersReducedMotion) {
         let heroTextActive = false;
@@ -410,7 +395,6 @@ function initReplayableScrollAnimations() {
         heroTextObserver.observe(heroText);
     }
 
-    // 4. Hero Motion SVG: Sky Drop + Impact Shake on every scroll (forward & reverse)
     const heroSvg = document.getElementById('heroDeskSvg');
     if (heroSvg && !prefersReducedMotion) {
         let hasDropped = false;
@@ -442,7 +426,6 @@ function initReplayableScrollAnimations() {
         svgObserver.observe(heroVisual);
     }
 
-    // 5. Interactive Glass Spotlight for Follow Buttons (Behance, Facebook, Whatsapp)
     document.querySelectorAll('.follow-btn').forEach((btn) => {
         btn.addEventListener('pointermove', (e) => {
             const rect = btn.getBoundingClientRect();
