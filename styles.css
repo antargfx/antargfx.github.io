@@ -1,4 +1,3 @@
-/* ===== CSS Variables ===== */
 :root {
     --background: hsl(0, 0%, 98%);
     --foreground: hsl(0, 0%, 12%);
@@ -12,19 +11,18 @@
     --muted-foreground: hsl(0, 0%, 45%);
     --border: hsl(0, 0%, 90%);
     --radius: 0.75rem;
-    
+
     --gradient-primary: linear-gradient(135deg, hsl(18, 100%, 60%) 0%, hsl(0, 100%, 50%) 100%);
     --shadow-soft: 0 4px 20px -4px hsla(0, 0%, 0%, 0.08);
     --shadow-elevated: 0 20px 50px -12px hsla(18, 100%, 60%, 0.25);
     --shadow-card: 0 10px 40px -10px hsla(0, 0%, 0%, 0.1);
-    
+
     --font-display: 'Playfair Display', Georgia, serif;
     --font-body: 'Inter', system-ui, sans-serif;
-    
+
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* ===== Reset & Base ===== */
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -66,7 +64,6 @@ button {
     background: none;
 }
 
-/* ===== Utilities ===== */
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -84,7 +81,6 @@ button {
     font-style: italic;
 }
 
-/* ===== Buttons ===== */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -123,7 +119,6 @@ button {
     margin-left: 0.25rem;
 }
 
-/* ===== Hero Section ===== */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -243,29 +238,6 @@ button {
     text-align: center;
 }
 
-.hero-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.4rem 1rem;
-    border-radius: 9999px;
-    background: hsla(18, 100%, 60%, 0.1);
-    border: 1px solid hsla(18, 100%, 60%, 0.22);
-    color: var(--primary);
-    font-weight: 600;
-    font-size: 0.9rem;
-    letter-spacing: 0.02em;
-    margin-bottom: 1.25rem;
-}
-
-.hero-badge-dot {
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background: var(--primary);
-    box-shadow: 0 0 0 4px hsla(18, 100%, 60%, 0.22);
-}
-
 .hero-intro {
     color: var(--primary);
     font-weight: 500;
@@ -305,7 +277,6 @@ button {
     line-height: 1.7;
 }
 
-/* Smooth Character Motion Wave (top hero texts only) */
 .wave-word {
     display: inline-flex;
     white-space: nowrap;
@@ -418,7 +389,6 @@ button {
     filter: drop-shadow(0 18px 34px hsla(18, 100%, 60%, 0.1));
 }
 
-/* Scoped styles for inline #heroDeskSvg (zero leakage to other icons) */
 #heroDeskSvg path,
 #heroDeskSvg rect,
 #heroDeskSvg circle,
@@ -445,7 +415,6 @@ button {
     stroke-dasharray: 0 9.4;
 }
 
-/* Scroll-triggered sky-drop -> impact-shake -> rest */
 #heroDeskSvg .dm-drop {
     opacity: 0;
     transform: translateY(-540px);
@@ -571,7 +540,6 @@ button {
     }
 }
 
-/* Open Editorial Stats Strip */
 .hero-stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -677,7 +645,6 @@ button {
     color: var(--primary);
 }
 
-/* ===== About Section ===== */
 .about {
     padding: 6rem 0;
     position: relative;
@@ -841,7 +808,6 @@ button {
     margin-top: 2.5rem;
 }
 
-/* ===== Projects Section ===== */
 .projects {
     padding: 6rem 0;
     background: hsla(210, 20%, 96%, 0.3);
@@ -884,7 +850,6 @@ button {
     color: var(--muted-foreground);
 }
 
-/* Slideshow */
 .slideshow-wrapper {
     position: relative;
     padding: 0 3rem;
@@ -1023,7 +988,6 @@ button {
     color: var(--primary);
 }
 
-/* Hide slideshow buttons on mobile */
 @media (max-width: 639px) {
     .slideshow-btn {
         display: none;
@@ -1064,7 +1028,6 @@ button {
     margin-top: 3rem;
 }
 
-/* ===== Contact Section ===== */
 .contact {
     padding: 3rem 0;
     position: relative;
@@ -1290,7 +1253,6 @@ button {
     cursor: not-allowed;
 }
 
-/* ===== Footer ===== */
 .footer {
     padding: 2rem 0;
     background: var(--foreground);
@@ -1342,7 +1304,6 @@ button {
     color: var(--primary);
 }
 
-/* ===== Follow Section ===== */
 .follow-section {
     padding: 5rem 0;
     position: relative;
@@ -1469,7 +1430,7 @@ hr {
   height: 1px;
   background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
 }
-/* ===== Toast ===== */
+
 .toast {
     position: fixed;
     bottom: 2rem;
@@ -1512,7 +1473,6 @@ hr {
     margin-top: 0.25rem;
 }
 
-/* ===== Animations ===== */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -1598,7 +1558,6 @@ hr {
     animation: float 3s ease-in-out infinite;
 }
 
-/* ===== Scrollbar ===== */
 ::-webkit-scrollbar {
     width: 8px;
 }
@@ -1616,7 +1575,6 @@ hr {
     background: hsl(18, 100%, 50%);
 }
 
-/* Replayable scroll animations (forward & reverse scroll) */
 .hero-text.wave-reset .wave-char,
 .hero-text.wave-reset .wave-line {
     animation: none !important;
@@ -1628,7 +1586,6 @@ hr {
     opacity: 0 !important;
 }
 
-/* Interactive Frosted Glass Buttons for Behance, Facebook & Whatsapp */
 .follow-btn {
     position: relative;
     overflow: hidden;
@@ -1734,4 +1691,339 @@ hr {
         animation: none !important;
         left: 0 !important;
     }
+}
+.software-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(6.5rem, 11vw, 8.75rem) 0 clamp(4.25rem, 7vw, 5.75rem);
+    text-align: center;
+    background: var(--background);
+}
+
+.software-hero-inner {
+    position: relative;
+    z-index: 10;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.software-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--primary);
+    margin-bottom: 0.75rem;
+}
+
+.software-eyebrow-line {
+    width: 1.5rem;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+}
+
+.software-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5.5vw, 4.1rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    margin-bottom: 1rem;
+    color: var(--foreground);
+}
+
+.software-hero-desc {
+    max-width: 34rem;
+    margin: 0 auto 2rem;
+    color: var(--muted-foreground);
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.software-toolbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.software-search-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+}
+
+.software-search-wrap i {
+    position: absolute;
+    left: 1.15rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted-foreground);
+    font-size: 0.9rem;
+    pointer-events: none;
+}
+
+.software-search-input {
+    width: 100%;
+    padding: 0.85rem 1.25rem 0.85rem 2.85rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(31, 31, 31, 0.1);
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    color: var(--foreground);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition-smooth);
+}
+
+.software-search-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px hsla(18, 100%, 60%, 0.18), var(--shadow-soft);
+}
+
+.software-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.software-filter-btn {
+    padding: 0.5rem 1.15rem;
+    border-radius: 9999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(31, 31, 31, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: var(--transition-smooth);
+}
+
+.software-filter-btn:hover {
+    color: var(--foreground);
+    border-color: hsla(18, 100%, 60%, 0.45);
+    transform: translateY(-1px);
+}
+
+.software-filter-btn.active {
+    background: var(--gradient-primary);
+    color: var(--primary-foreground);
+    border-color: transparent;
+    box-shadow: 0 10px 24px -8px hsla(18, 100%, 60%, 0.45);
+}
+
+.software-catalog {
+    padding: clamp(3rem, 6vw, 4.75rem) 0 clamp(4.5rem, 8vw, 6rem);
+    position: relative;
+}
+
+.software-bar-wrap {
+    position: relative;
+    border-top: 1.5px solid hsla(0, 0%, 12%, 0.1);
+    padding-top: clamp(2rem, 4vw, 3rem);
+}
+
+.software-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.software-card {
+    position: relative;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.78) 100%);
+    border: 1px solid rgba(31, 31, 31, 0.08);
+    border-radius: 1.25rem;
+    padding: 1.85rem;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 28px -12px rgba(31, 31, 31, 0.08);
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.32s ease,
+                border-color 0.32s ease;
+    overflow: hidden;
+}
+
+.software-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    right: 12%;
+    height: 2.5px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.software-card:hover {
+    transform: translateY(-6px);
+    border-color: hsla(18, 100%, 60%, 0.38);
+    box-shadow: 0 22px 46px -18px hsla(18, 100%, 60%, 0.24), 0 10px 24px -12px rgba(31, 31, 31, 0.08);
+}
+
+.software-card:hover::before {
+    opacity: 1;
+}
+
+.software-card.is-hidden {
+    display: none;
+}
+
+.software-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.software-icon-box {
+    width: 3.35rem;
+    height: 3.35rem;
+    border-radius: 0.95rem;
+    background: hsla(18, 100%, 60%, 0.1);
+    border: 1px solid hsla(18, 100%, 60%, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 1.35rem;
+    transition: var(--transition-smooth);
+}
+
+.software-card:hover .software-icon-box {
+    background: var(--gradient-primary);
+    border-color: transparent;
+    color: var(--primary-foreground);
+    transform: scale(1.06);
+}
+
+.software-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.3rem 0.7rem;
+    border-radius: 9999px;
+    background: var(--secondary);
+    color: var(--muted-foreground);
+}
+
+.software-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin-bottom: 0.55rem;
+}
+
+.software-card p {
+    color: var(--muted-foreground);
+    font-size: 0.93rem;
+    line-height: 1.6;
+    margin-bottom: 1.35rem;
+    flex-grow: 1;
+}
+
+.software-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid hsla(0, 0%, 12%, 0.07);
+}
+
+.software-pass-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.65rem;
+    border-radius: 9999px;
+    background: hsla(18, 100%, 60%, 0.1);
+    color: var(--primary);
+    font-size: 0.74rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.software-pass-badge:hover {
+    background: hsla(18, 100%, 60%, 0.18);
+}
+
+.software-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--foreground);
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(31, 31, 31, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: var(--transition-smooth);
+}
+
+.software-action-btn:hover {
+    background: var(--gradient-primary);
+    color: var(--primary-foreground);
+    border-color: transparent;
+    box-shadow: 0 10px 22px -8px hsla(18, 100%, 60%, 0.45);
+    transform: translateY(-1px);
+}
+
+.software-action-btn span {
+    transition: transform 0.25s ease;
+}
+
+.software-action-btn:hover span {
+    transform: translateX(3px);
+}
+
+.software-card-upcoming {
+    background: linear-gradient(145deg, rgba(255, 112, 51, 0.06) 0%, rgba(255, 255, 255, 0.88) 100%);
+    border-style: dashed;
+    border-color: hsla(18, 100%, 60%, 0.35);
+}
+
+.software-empty {
+    display: none;
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--muted-foreground);
+    font-size: 1rem;
+}
+
+.software-empty.is-visible {
+    display: block;
+}
+.software-hero .circle-3 {
+    top: 26%;
+    left: 14%;
+}
+
+.software-hero-inner {
+    max-width: 820px;
+}
+
+.software-search-wrap {
+    max-width: 480px;
+    margin: 0 auto;
 }
